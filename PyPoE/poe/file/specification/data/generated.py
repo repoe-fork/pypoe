@@ -74,7 +74,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -84,7 +84,7 @@ specification = Specification(
                     file_ext=".ot, .otc",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -93,11 +93,11 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -106,43 +106,43 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -177,11 +177,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -198,19 +198,19 @@ specification = Specification(
                     key="Achievements.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -300,7 +300,7 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -308,7 +308,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -324,7 +324,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -336,19 +336,19 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -365,11 +365,11 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -382,15 +382,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -442,15 +442,15 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -536,7 +536,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -563,7 +563,7 @@ specification = Specification(
                     key="ActiveSkillType.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -585,7 +585,7 @@ specification = Specification(
                     key="AlternateSkillTargetingBehaviours.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -600,15 +600,15 @@ specification = Specification(
                     key="VirtualStatContextFlags.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -617,7 +617,7 @@ specification = Specification(
                     key="ActiveSkills.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -634,11 +634,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -654,7 +654,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -662,11 +662,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="QuestFlags.dat",
                 ),
@@ -680,7 +680,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -689,23 +689,23 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -727,7 +727,7 @@ specification = Specification(
                     file_ext=".dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -740,7 +740,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -767,7 +767,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -795,15 +795,15 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -890,7 +890,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="BuffDefinitions.dat",
                 ),
@@ -900,7 +900,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MiscAnimated.dat",
                 ),
@@ -909,63 +909,63 @@ specification = Specification(
         "AfflictionBalancePerLevel.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -991,15 +991,15 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -1011,7 +1011,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -1029,7 +1029,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -1042,7 +1042,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -1138,19 +1138,19 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1158,7 +1158,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -1206,35 +1206,35 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1242,7 +1242,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1269,11 +1269,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1316,7 +1316,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1388,7 +1388,7 @@ specification = Specification(
                     key="PassiveSkillTreeUIArt.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -1422,39 +1422,39 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1521,7 +1521,7 @@ specification = Specification(
                     key="AncestralTrialDialogueEvents.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1535,47 +1535,47 @@ specification = Specification(
                     key="Characters.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -1587,7 +1587,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -1653,7 +1653,7 @@ specification = Specification(
                     key="AncestralTrialTribes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1666,11 +1666,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -1703,7 +1703,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1712,19 +1712,19 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -1760,31 +1760,31 @@ specification = Specification(
         "AncestralTrialShopSlotEntries.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -1880,19 +1880,19 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1916,19 +1916,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -1961,7 +1961,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -1969,11 +1969,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2001,7 +2001,7 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -2014,19 +2014,19 @@ specification = Specification(
                     key="Inventories.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -2040,15 +2040,15 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -2061,15 +2061,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -2083,7 +2083,7 @@ specification = Specification(
                     key="Animation.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -2092,21 +2092,21 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|generic",
                     key="Animation.dat",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|generic",
                     key="Animation.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
             ),
@@ -2124,7 +2124,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -2137,7 +2137,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -2192,15 +2192,15 @@ specification = Specification(
                     file_ext=".bk",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -2212,7 +2212,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -2220,11 +2220,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -2348,15 +2348,15 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -2374,7 +2374,7 @@ specification = Specification(
                     key="ArchnemesisMods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -2391,7 +2391,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -2401,19 +2401,19 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -2504,7 +2504,7 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2559,11 +2559,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -2614,11 +2614,11 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2642,11 +2642,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2654,11 +2654,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="PassiveSkillTreeUIArt.dat",
                 ),
@@ -2713,7 +2713,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2750,7 +2750,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2762,19 +2762,19 @@ specification = Specification(
         "AtlasFog.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -2797,7 +2797,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Stats.dat",
                 ),
@@ -2806,16 +2806,16 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MonsterPackCounts.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2824,35 +2824,35 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -2879,7 +2879,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -2941,7 +2941,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
@@ -2951,15 +2951,15 @@ specification = Specification(
                     key="AtlasThreadTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -2990,7 +2990,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -3004,23 +3004,23 @@ specification = Specification(
                     key="AtlasNode.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -3093,7 +3093,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -3107,19 +3107,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -3128,15 +3128,15 @@ specification = Specification(
                     key="MapNodeHeader.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -3165,11 +3165,11 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3209,7 +3209,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -3223,7 +3223,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -3232,11 +3232,11 @@ specification = Specification(
                     key="MapNodeHeader.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -3273,30 +3273,30 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -3304,19 +3304,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3339,11 +3339,11 @@ specification = Specification(
         "AtlasPositions.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3397,7 +3397,7 @@ specification = Specification(
                     key="AtlasPrimordialAltarChoiceTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -3418,11 +3418,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3431,7 +3431,7 @@ specification = Specification(
                     key="QuestItems.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -3444,11 +3444,11 @@ specification = Specification(
         "AtlasPrimordialBossOptions.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3519,19 +3519,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3599,11 +3599,11 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -3621,23 +3621,23 @@ specification = Specification(
                     key="AtlasThreadTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3659,23 +3659,23 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -3688,7 +3688,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -3706,27 +3706,27 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -3739,11 +3739,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -3759,11 +3759,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3791,7 +3791,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3800,7 +3800,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -3836,11 +3836,11 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -3854,24 +3854,24 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Colours.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Colours.dat",
                 ),
@@ -3884,21 +3884,21 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Keys2",
+                    name="Keys2",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="NPCTextAudio.dat",
                 ),
@@ -3941,7 +3941,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -3957,19 +3957,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -3981,17 +3981,17 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -4003,15 +4003,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4023,7 +4023,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="MiscAnimated.dat",
                 ),
@@ -4056,15 +4056,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -4072,7 +4072,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -4092,7 +4092,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4108,11 +4108,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
@@ -4120,15 +4120,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4154,23 +4154,23 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -4189,15 +4189,15 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -4224,7 +4224,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -4232,19 +4232,19 @@ specification = Specification(
         "AzmeriFeatureRooms.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -4253,7 +4253,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -4283,11 +4283,11 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -4471,7 +4471,7 @@ specification = Specification(
                     description="the item which represents this item in the fragment stash tab",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4485,7 +4485,7 @@ specification = Specification(
                     key="ItemStances.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4503,7 +4503,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4512,15 +4512,15 @@ specification = Specification(
                     key="ShopTag.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -4574,15 +4574,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4595,7 +4595,7 @@ specification = Specification(
                     key="MtxTypeGameSpecific.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4603,19 +4603,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4638,7 +4638,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -4655,7 +4655,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -4684,7 +4684,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4712,7 +4712,7 @@ specification = Specification(
                     key="BestiaryEncounters.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4734,7 +4734,7 @@ specification = Specification(
                     key="BestiaryGenus.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4747,11 +4747,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -4813,7 +4813,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -4822,7 +4822,7 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4910,7 +4910,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -4930,7 +4930,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5020,7 +5020,7 @@ specification = Specification(
                     key="BestiaryRecipeCategories.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -5029,11 +5029,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5077,7 +5077,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5096,15 +5096,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -5113,7 +5113,7 @@ specification = Specification(
                     key="BetrayalTargets.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5132,11 +5132,11 @@ specification = Specification(
                     key="BetrayalUpgrades.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -5145,11 +5145,11 @@ specification = Specification(
                     key="BetrayalChoiceActions.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -5158,7 +5158,7 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -5183,15 +5183,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5221,11 +5221,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5350,7 +5350,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -5373,7 +5373,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5387,15 +5387,15 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5408,15 +5408,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
@@ -5479,7 +5479,7 @@ specification = Specification(
                     enum="BETRAYAL_UPGRADE_SLOTS",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -5498,7 +5498,7 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5542,11 +5542,11 @@ specification = Specification(
                     key="BuffTemplates.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -5575,35 +5575,35 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -5745,15 +5745,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -5787,7 +5787,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|generic",
                     key="BlightEncounterTypes.dat",
                 ),
@@ -5805,15 +5805,15 @@ specification = Specification(
                     key="BlightEncounterTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -5872,23 +5872,23 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -5906,31 +5906,31 @@ specification = Specification(
                     key="BlightTopologyNodes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -5943,7 +5943,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -5955,31 +5955,31 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data4",
+                    name="Data4",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data5",
+                    name="Data5",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data6",
+                    name="Data6",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -5997,7 +5997,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6032,7 +6032,7 @@ specification = Specification(
                     key="BlightTowers.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6044,7 +6044,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6068,7 +6068,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -6081,7 +6081,7 @@ specification = Specification(
                     key="BlightTowers.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6094,7 +6094,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6111,15 +6111,15 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6151,11 +6151,11 @@ specification = Specification(
                     key="ImpactSoundData.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -6226,11 +6226,11 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6239,15 +6239,15 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6384,15 +6384,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -6433,7 +6433,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -6445,27 +6445,27 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -6478,11 +6478,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6490,11 +6490,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6515,19 +6515,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -6556,23 +6556,23 @@ specification = Specification(
                     key="BrequelFruitRewardTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6606,7 +6606,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -6652,7 +6652,7 @@ specification = Specification(
                     key="NPCs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6685,7 +6685,7 @@ specification = Specification(
                     key="SkillGems.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6714,15 +6714,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6808,7 +6808,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6826,11 +6826,11 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -6839,11 +6839,11 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6851,19 +6851,19 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6871,7 +6871,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6883,7 +6883,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6892,7 +6892,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6900,7 +6900,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6908,19 +6908,19 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Flag11",
+                    name="Flag11",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag12",
+                    name="Flag12",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6929,7 +6929,7 @@ specification = Specification(
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Flag13",
+                    name="Flag13",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -6953,45 +6953,45 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag14",
+                    name="Flag14",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag15",
+                    name="Flag15",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag16",
+                    name="Flag16",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag17",
+                    name="Flag17",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag18",
+                    name="Flag18",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag19",
+                    name="Flag19",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -7029,11 +7029,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -7042,11 +7042,11 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -7055,19 +7055,19 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="InPresence",
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -7086,31 +7086,31 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7129,15 +7129,15 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7150,27 +7150,27 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -7184,35 +7184,35 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7254,7 +7254,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7263,7 +7263,7 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7299,7 +7299,7 @@ specification = Specification(
                     key="PreloadGroups.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -7335,7 +7335,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -7360,27 +7360,27 @@ specification = Specification(
                     key="SkillWeaponEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
             ),
@@ -7397,7 +7397,7 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7418,19 +7418,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -7448,11 +7448,11 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7468,15 +7468,15 @@ specification = Specification(
                     description="For Jack the Axe unique",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -7508,7 +7508,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -7558,7 +7558,7 @@ specification = Specification(
                     key="CharacterPanelTabs.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -7567,11 +7567,11 @@ specification = Specification(
                     key="StatDescriptionFunctions.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -7584,7 +7584,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7592,7 +7592,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7624,7 +7624,7 @@ specification = Specification(
                     key="MapPins.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="QuestFlags.dat",
                 ),
@@ -7684,7 +7684,7 @@ specification = Specification(
                     key="CharacterStartQuestState.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -7722,11 +7722,11 @@ specification = Specification(
                     file_ext=".ogg",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -7814,15 +7814,15 @@ specification = Specification(
                     key="SkillGems.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7854,12 +7854,12 @@ specification = Specification(
                     key="SkillGems.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="SkillGems.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="SkillGems.dat",
                 ),
@@ -7869,7 +7869,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7884,11 +7884,11 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -7940,11 +7940,11 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -7994,25 +7994,25 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Key4",
+                    name="Key4",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -8021,7 +8021,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Key5",
+                    name="Key5",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
@@ -8065,19 +8065,19 @@ specification = Specification(
                     key="Chests.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -8171,11 +8171,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -8189,27 +8189,27 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -8218,7 +8218,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8241,7 +8241,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -8249,7 +8249,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -8274,7 +8274,7 @@ specification = Specification(
                     file_ext=".ot, .otc",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8283,19 +8283,19 @@ specification = Specification(
                     key="MinimapIcons.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8309,11 +8309,11 @@ specification = Specification(
                     key="Colours.dat",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8331,7 +8331,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8340,11 +8340,11 @@ specification = Specification(
                     key="WorldObjectQuickActions.dat",
                 ),
                 Field(
-                    name="Flag11",
+                    name="Flag11",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -8372,11 +8372,11 @@ specification = Specification(
                     type="float",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -8393,7 +8393,7 @@ specification = Specification(
                     key="GamepadButton.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -8430,7 +8430,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -8463,7 +8463,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -8545,7 +8545,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -8636,7 +8636,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -8649,11 +8649,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -8692,41 +8692,41 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -8763,23 +8763,23 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -8805,7 +8805,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -8814,7 +8814,7 @@ specification = Specification(
                     key="TypeTags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -8889,27 +8889,27 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -8973,7 +8973,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="ItemClasses.dat",
                 ),
@@ -9005,11 +9005,11 @@ specification = Specification(
                     key="CraftingItemClassCategories.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -9018,11 +9018,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -9041,25 +9041,25 @@ specification = Specification(
                     key="ModType.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -9078,11 +9078,11 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9130,12 +9130,12 @@ specification = Specification(
         "CraftingBenchSpecificOptionId.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                     unique=True,
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -9152,7 +9152,7 @@ specification = Specification(
                     key="HideoutCraftingBenchDoodads.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9165,11 +9165,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -9236,7 +9236,7 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -9244,11 +9244,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -9265,19 +9265,19 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -9290,19 +9290,19 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9335,11 +9335,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -9352,7 +9352,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9402,11 +9402,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9472,11 +9472,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -9488,7 +9488,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -9519,11 +9519,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9585,7 +9585,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -9595,7 +9595,7 @@ specification = Specification(
                     file_ext=".bk2",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -9605,7 +9605,7 @@ specification = Specification(
                     file_ext=".bk2",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -9614,7 +9614,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -9647,11 +9647,11 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -9660,7 +9660,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -9704,31 +9704,31 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9752,19 +9752,19 @@ specification = Specification(
                     file_ext=".pet",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -9781,11 +9781,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -9828,7 +9828,7 @@ specification = Specification(
                     key="ImpactSoundData.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -9847,7 +9847,7 @@ specification = Specification(
                     key="DamageHitEffects.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9879,35 +9879,35 @@ specification = Specification(
                     key="MonsterPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -9915,11 +9915,11 @@ specification = Specification(
         "DeepwaterBalancePerLevel.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -9958,7 +9958,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="ClientStrings.dat",
                 ),
@@ -9984,11 +9984,11 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10001,15 +10001,15 @@ specification = Specification(
                     key="CurrencyItems.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10017,15 +10017,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -10034,31 +10034,31 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10080,7 +10080,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -10122,51 +10122,51 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -10192,11 +10192,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -10205,7 +10205,7 @@ specification = Specification(
                     key="ClientStrings2.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10223,7 +10223,7 @@ specification = Specification(
                     file_ext=".arm",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10231,15 +10231,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10248,19 +10248,19 @@ specification = Specification(
                     key="DeepwaterBiomes.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10273,7 +10273,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="ref|generic",
                     key="DeepwaterRooms.dat",
                 ),
@@ -10287,7 +10287,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10451,7 +10451,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10480,11 +10480,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -10518,11 +10518,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -10537,11 +10537,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -10652,27 +10652,27 @@ specification = Specification(
                     key="DelveCraftingModifierDescriptions.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -10693,7 +10693,7 @@ specification = Specification(
         "DelveDynamite.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10702,7 +10702,7 @@ specification = Specification(
                     key="Projectiles.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -10711,31 +10711,31 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10744,7 +10744,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -10779,7 +10779,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -10791,31 +10791,31 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data4",
+                    name="Data4",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data5",
+                    name="Data5",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data6",
+                    name="Data6",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -10837,19 +10837,19 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -10865,7 +10865,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10893,27 +10893,27 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -10925,7 +10925,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -10934,107 +10934,107 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag11",
+                    name="Flag11",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -11042,7 +11042,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag12",
+                    name="Flag12",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -11062,23 +11062,23 @@ specification = Specification(
         "DelveRewardTierConstants.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -11203,7 +11203,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -11212,7 +11212,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -11268,7 +11268,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -11277,7 +11277,7 @@ specification = Specification(
                     key="UIArtAscendancy.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -11317,7 +11317,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -11455,7 +11455,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -11495,11 +11495,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -11547,6 +11547,7 @@ specification = Specification(
                 Field(
                     name="Effects",
                     type="ref|list|int",
+                    enum="CARD_ANIMATED_EFFECTS",
                 ),
                 Field(
                     name="MaskFile",
@@ -11597,7 +11598,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -11654,12 +11655,12 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
@@ -11668,7 +11669,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -11713,7 +11714,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -11730,7 +11731,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -11751,67 +11752,67 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key4",
+                    name="Key4",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key5",
+                    name="Key5",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key6",
+                    name="Key6",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key7",
+                    name="Key7",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key8",
+                    name="Key8",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key9",
+                    name="Key9",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key10",
+                    name="Key10",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -11864,7 +11865,7 @@ specification = Specification(
         "EffectDrivenSkill.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -11873,111 +11874,111 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -12002,31 +12003,31 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -12054,7 +12055,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12109,7 +12110,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12123,19 +12124,19 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -12148,11 +12149,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="short",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -12170,23 +12171,23 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="short",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -12267,11 +12268,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12309,7 +12310,7 @@ specification = Specification(
                     file_ext=".ot",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12318,11 +12319,11 @@ specification = Specification(
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -12357,7 +12358,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -12371,11 +12372,11 @@ specification = Specification(
                     key="PreloadGroups.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -12453,47 +12454,47 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key4",
+                    name="Key4",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key5",
+                    name="Key5",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key6",
+                    name="Key6",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key7",
+                    name="Key7",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key8",
+                    name="Key8",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key9",
+                    name="Key9",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key10",
+                    name="Key10",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -12574,7 +12575,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -12746,7 +12747,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -12754,11 +12755,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Key11",
+                    name="Key11",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -12766,11 +12767,11 @@ specification = Specification(
         "EvergreenAchievements.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12793,75 +12794,75 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -12869,31 +12870,31 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -12907,63 +12908,63 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown22",
+                    name="Unknown22",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown23",
+                    name="Unknown23",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown24",
+                    name="Unknown24",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown25",
+                    name="Unknown25",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown26",
+                    name="Unknown26",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -12980,11 +12981,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
@@ -12993,15 +12994,15 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -13027,11 +13028,11 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -13053,59 +13054,59 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -13189,7 +13190,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13235,11 +13236,11 @@ specification = Specification(
                     key="ExpeditionDeals.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13248,27 +13249,27 @@ specification = Specification(
                     key="ItemConditions.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -13303,15 +13304,15 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
@@ -13356,11 +13357,11 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -13445,11 +13446,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13461,11 +13462,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -13501,7 +13502,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13515,11 +13516,11 @@ specification = Specification(
                     key="ExpeditionAreas.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -13558,7 +13559,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -13566,23 +13567,23 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13611,15 +13612,15 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13642,7 +13643,7 @@ specification = Specification(
                     key="BuffTemplates.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -13667,19 +13668,19 @@ specification = Specification(
                     file_ext=".tdt",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|generic",
                     key="ExtraTerrainFeatures.dat",
                 ),
@@ -13689,11 +13690,11 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -13732,15 +13733,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13752,23 +13753,23 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13776,19 +13777,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -13796,8 +13797,9 @@ specification = Specification(
         "FishingHookTypes.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="Name",
@@ -13808,8 +13810,9 @@ specification = Specification(
         "FishingLureTypes.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="Name",
@@ -13834,15 +13837,15 @@ specification = Specification(
                     key="HideoutDoodads.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -13856,7 +13859,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -13864,36 +13867,36 @@ specification = Specification(
         "FixedMissions.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestAchievements.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -13968,7 +13971,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -13996,19 +13999,19 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -14057,7 +14060,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14082,19 +14085,19 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -14175,23 +14178,23 @@ specification = Specification(
                     key="GameObjectTasks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -14256,7 +14259,7 @@ specification = Specification(
                     key="GamepadButton.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -14264,12 +14267,12 @@ specification = Specification(
         "GamepadThumbstick.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                     unique=True,
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -14407,7 +14410,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -14446,103 +14449,103 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14555,15 +14558,15 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14572,19 +14575,19 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag11",
+                    name="Flag11",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14593,59 +14596,59 @@ specification = Specification(
                     key="GeometryChannel.dat",
                 ),
                 Field(
-                    name="Flag12",
+                    name="Flag12",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag13",
+                    name="Flag13",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Flag14",
+                    name="Flag14",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag15",
+                    name="Flag15",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag16",
+                    name="Flag16",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag17",
+                    name="Flag17",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag18",
+                    name="Flag18",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag19",
+                    name="Flag19",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag20",
+                    name="Flag20",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14688,23 +14691,23 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14713,7 +14716,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -14723,11 +14726,11 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -14745,67 +14748,67 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14814,23 +14817,23 @@ specification = Specification(
                     key="GeometryChannel.dat",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -14853,91 +14856,91 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -14946,35 +14949,35 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -14983,19 +14986,19 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown22",
+                    name="Unknown22",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown23",
+                    name="Unknown23",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15008,31 +15011,31 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown24",
+                    name="Unknown24",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown25",
+                    name="Unknown25",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown26",
+                    name="Unknown26",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown27",
+                    name="Unknown27",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown28",
+                    name="Unknown28",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown29",
+                    name="Unknown29",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -15065,7 +15068,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15088,7 +15091,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15101,15 +15104,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -15127,11 +15130,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15144,7 +15147,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -15156,11 +15159,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -15178,15 +15181,15 @@ specification = Specification(
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15219,7 +15222,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15241,11 +15244,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -15276,7 +15279,7 @@ specification = Specification(
                     type="float",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -15407,7 +15410,7 @@ specification = Specification(
                     type="uint",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -15451,7 +15454,7 @@ specification = Specification(
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15470,15 +15473,15 @@ specification = Specification(
                     description="Used as the ID for tables like GeometryAttack",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15568,7 +15571,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15670,15 +15673,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15687,15 +15690,15 @@ specification = Specification(
                     key="ClientStrings2.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15708,7 +15711,7 @@ specification = Specification(
                     key="GraphicalItemExchange.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15717,39 +15720,39 @@ specification = Specification(
                     key="Inventories.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15762,19 +15765,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -15796,11 +15799,11 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15809,7 +15812,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -15822,7 +15825,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15840,31 +15843,31 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15887,11 +15890,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -15919,11 +15922,11 @@ specification = Specification(
                     key="GroundEffectTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -15932,15 +15935,15 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15950,7 +15953,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -15973,23 +15976,23 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -15998,19 +16001,19 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -16023,7 +16026,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -16035,7 +16038,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16069,7 +16072,7 @@ specification = Specification(
                     key="CoreLeagues.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -16199,6 +16202,7 @@ specification = Specification(
                 Field(
                     name="GameMode",
                     type="int",
+                    enum="GAME_MODES",
                 ),
             ),
             virtual_fields=(
@@ -16243,7 +16247,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -16279,47 +16283,47 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16353,7 +16357,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -16368,7 +16372,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -16382,7 +16386,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -16395,51 +16399,51 @@ specification = Specification(
                     key="HeistAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16457,7 +16461,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -16492,19 +16496,19 @@ specification = Specification(
                     file_ext=".dgr",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -16554,27 +16558,27 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -16603,19 +16607,19 @@ specification = Specification(
                     key="HeistValueScaling.dat",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -16629,15 +16633,15 @@ specification = Specification(
                     key="HeistValueScaling.dat",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16658,7 +16662,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
@@ -16683,11 +16687,11 @@ specification = Specification(
                     key="HeistJobs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16717,50 +16721,50 @@ specification = Specification(
         "HeistChokepointFormation.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="GrantedEffects.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="GrantedEffects.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -16815,15 +16819,15 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -16850,7 +16854,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -16864,19 +16868,19 @@ specification = Specification(
                     key="HeistJobs.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -16912,83 +16916,83 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17006,11 +17010,11 @@ specification = Specification(
                     key="HeistAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17020,27 +17024,27 @@ specification = Specification(
                     file_ext=".dgr",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17065,11 +17069,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17184,7 +17188,7 @@ specification = Specification(
                     key="NPCs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17212,7 +17216,7 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17225,19 +17229,19 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -17274,7 +17278,7 @@ specification = Specification(
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -17290,11 +17294,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17381,27 +17385,27 @@ specification = Specification(
                     key="MonsterPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -17430,11 +17434,11 @@ specification = Specification(
                     key="HeistJobs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17442,7 +17446,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17456,27 +17460,27 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17485,7 +17489,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17504,11 +17508,11 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17516,7 +17520,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17525,7 +17529,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17534,7 +17538,7 @@ specification = Specification(
                     key="HeistIntroAreas.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17543,7 +17547,7 @@ specification = Specification(
                     key="HeistRooms.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -17565,7 +17569,7 @@ specification = Specification(
                     key="NPCAudio.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17598,31 +17602,31 @@ specification = Specification(
                     key="HeistJobs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -17640,7 +17644,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -17665,19 +17669,19 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17695,11 +17699,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -17737,11 +17741,11 @@ specification = Specification(
                     key="MonsterPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -17766,31 +17770,31 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
@@ -17822,7 +17826,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -17875,7 +17879,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -18025,7 +18029,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -18058,23 +18062,23 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -18098,11 +18102,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -18136,7 +18140,7 @@ specification = Specification(
                     file_ext=".ot, .otc",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18149,7 +18153,7 @@ specification = Specification(
                     key="HideoutDoodadTags.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18163,11 +18167,11 @@ specification = Specification(
                     key="HideoutDoodadCategory.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18176,7 +18180,7 @@ specification = Specification(
                     key="AchievementSetRewards.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18195,11 +18199,11 @@ specification = Specification(
                     key="HideoutDoodads.dat",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -18226,7 +18230,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -18235,7 +18239,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -18244,11 +18248,11 @@ specification = Specification(
                     key="Quest.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18257,7 +18261,7 @@ specification = Specification(
                     key="Rulesets.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -18284,15 +18288,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -18364,19 +18368,19 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -18398,39 +18402,39 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -18443,55 +18447,55 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -18524,7 +18528,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -18563,7 +18567,7 @@ specification = Specification(
                     key="HudManaVisuals.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -18581,19 +18585,19 @@ specification = Specification(
                     description="Located in Audio/SoundEffects. Format has SG removed and $(#) replaced with the number",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -18607,7 +18611,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -18655,15 +18659,15 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -18696,19 +18700,19 @@ specification = Specification(
                     key="IncursionChests.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -18743,7 +18747,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -18756,23 +18760,23 @@ specification = Specification(
                     key="IncursionRooms.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -18856,11 +18860,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -18874,21 +18878,21 @@ specification = Specification(
                     key="FlavourText.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Keys2",
+                    name="Keys2",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Mods.dat",
                 ),
@@ -18920,6 +18924,7 @@ specification = Specification(
                 Field(
                     name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="SupportGem",
@@ -18937,6 +18942,7 @@ specification = Specification(
                 Field(
                     name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="SkillGem1",
@@ -18975,6 +18981,7 @@ specification = Specification(
                 Field(
                     name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="SupportGem",
@@ -19000,7 +19007,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -19009,23 +19016,23 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -19098,7 +19105,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -19111,11 +19118,11 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -19129,19 +19136,19 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -19161,27 +19168,27 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -19198,7 +19205,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -19221,7 +19228,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -19245,19 +19252,19 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -19283,7 +19290,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -19309,7 +19316,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -19354,11 +19361,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -19383,15 +19390,15 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -19408,15 +19415,15 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -19428,7 +19435,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -19437,7 +19444,7 @@ specification = Specification(
                     key="Words.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -19546,7 +19553,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -19578,7 +19585,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -19596,11 +19603,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -19617,15 +19624,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -19649,7 +19656,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -19695,7 +19702,7 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -19751,11 +19758,11 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -19847,43 +19854,43 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
@@ -19903,43 +19910,43 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                     file_path=True,
                     file_ext=".ao",
@@ -20051,11 +20058,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -20090,7 +20097,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20103,51 +20110,51 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -20164,7 +20171,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20173,7 +20180,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -20202,36 +20209,36 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Keys2",
+                    name="Keys2",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="ItemVisualShaderEffect.dat",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -20255,19 +20262,19 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -20280,7 +20287,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -20327,11 +20334,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20369,19 +20376,19 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20390,11 +20397,11 @@ specification = Specification(
                     key="Words.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -20413,11 +20420,11 @@ specification = Specification(
                     key="MicrotransactionOnKillEffects.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20431,7 +20438,7 @@ specification = Specification(
                     key="ItemisedVisualEffectExclusiveTypes.dat",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20440,7 +20447,7 @@ specification = Specification(
                     key="GameObjectTasks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20464,11 +20471,11 @@ specification = Specification(
         "JobAssassinationSpawnerGroups.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -20480,7 +20487,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -20489,19 +20496,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20542,7 +20549,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -20582,11 +20589,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -20635,7 +20642,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20674,7 +20681,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20735,7 +20742,7 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20744,7 +20751,7 @@ specification = Specification(
                     key="LabyrinthCraftOptionTiers.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20753,7 +20760,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20762,7 +20769,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20802,7 +20809,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -20818,11 +20825,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -20885,15 +20892,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -20912,7 +20919,7 @@ specification = Specification(
                     key="LabyrinthSecretEffects.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -20921,27 +20928,27 @@ specification = Specification(
                     key="LabyrinthSecretEffects.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -20962,7 +20969,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -20979,19 +20986,19 @@ specification = Specification(
                     key="LabyrinthExclusionGroups.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21004,7 +21011,7 @@ specification = Specification(
                     key="LabyrinthSection.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21050,15 +21057,15 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21067,11 +21074,11 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -21135,7 +21142,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21144,11 +21151,11 @@ specification = Specification(
                     key="Words.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -21156,11 +21163,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21196,7 +21203,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -21228,11 +21235,11 @@ specification = Specification(
                     key="LakeRooms.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21241,15 +21248,15 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21271,7 +21278,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -21305,7 +21312,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21318,7 +21325,7 @@ specification = Specification(
                     key="StampFamily.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -21345,7 +21352,7 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -21433,7 +21440,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -21445,11 +21452,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -21457,27 +21464,27 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -21524,7 +21531,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -21536,43 +21543,43 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21585,23 +21592,23 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -21618,63 +21625,63 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21692,19 +21699,19 @@ specification = Specification(
                     key="LegionRanks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21712,15 +21719,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21728,7 +21735,7 @@ specification = Specification(
         "LegionChestTypes.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="MonsterVarieties.dat",
                 ),
@@ -21743,7 +21750,7 @@ specification = Specification(
                     key="Chests.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21770,11 +21777,11 @@ specification = Specification(
                     key="LegionBalancePerLevel.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -21813,11 +21820,11 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -21853,35 +21860,35 @@ specification = Specification(
                     key="LegionRanks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -21904,7 +21911,7 @@ specification = Specification(
                     key="LegionRanks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21913,43 +21920,43 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data4",
+                    name="Data4",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data5",
+                    name="Data5",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21967,23 +21974,23 @@ specification = Specification(
         "LegionRanks.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -21992,15 +21999,15 @@ specification = Specification(
                     key="LegionBalancePerLevel.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -22018,7 +22025,7 @@ specification = Specification(
                     key="MinimapIcons.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -22027,7 +22034,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -22048,27 +22055,27 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -22149,7 +22156,7 @@ specification = Specification(
         "MapCompletionAchievements.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -22173,7 +22180,7 @@ specification = Specification(
                     key="MapTierAchievements.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -22215,17 +22222,17 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -22255,7 +22262,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -22265,11 +22272,11 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
@@ -22278,27 +22285,27 @@ specification = Specification(
                     key="MapKeys.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data4",
+                    name="Data4",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -22334,19 +22341,19 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -22355,11 +22362,11 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -22368,11 +22375,11 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -22381,7 +22388,7 @@ specification = Specification(
                     key="AtlasNode.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -22405,47 +22412,47 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -22478,27 +22485,27 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -22506,7 +22513,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -22514,15 +22521,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -22601,11 +22608,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -22655,7 +22662,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -22669,7 +22676,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -22936,7 +22943,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="AuguryTier",
                     type="int",
                 ),
             ),
@@ -22966,6 +22973,11 @@ specification = Specification(
                     fields=("MirageTier",),
                     alias=True,
                 ),
+                VirtualField(
+                    name="DeepwaterTier",
+                    fields=("AbyssalTier",),
+                    alias=True,
+                ),
             ),
         ),
         "MapStashSpecialSubStashGroup.dat": File(
@@ -22984,11 +22996,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -23002,15 +23014,15 @@ specification = Specification(
                     key="ShaperGuardians.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|generic",
                     key="MapStashSpecialSubStashGroup.dat",
                 ),
@@ -23023,7 +23035,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23036,7 +23048,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23121,7 +23133,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -23133,7 +23145,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -23239,15 +23251,15 @@ specification = Specification(
                     enum="MAP_GENERATION",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -23284,7 +23296,7 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -23309,11 +23321,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23322,7 +23334,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23330,12 +23342,12 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23344,16 +23356,16 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -23392,7 +23404,7 @@ specification = Specification(
                     key="ActiveSkills.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23436,7 +23448,7 @@ specification = Specification(
                     key="MeleeTrails.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -23446,11 +23458,11 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -23464,7 +23476,7 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23474,19 +23486,19 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -23496,11 +23508,11 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -23513,7 +23525,7 @@ specification = Specification(
                     key="MemoryLineType.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23526,11 +23538,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -23561,7 +23573,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23569,11 +23581,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23582,7 +23594,7 @@ specification = Specification(
                     key="AtlasNode.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23699,11 +23711,11 @@ specification = Specification(
                     key="MercenarySkills.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -23716,7 +23728,7 @@ specification = Specification(
                     key="MercenarySkills.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -23737,7 +23749,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23745,19 +23757,19 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -23789,7 +23801,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23798,11 +23810,11 @@ specification = Specification(
                     key="ExtraTerrainFeatures.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23843,6 +23855,15 @@ specification = Specification(
                 ),
             ),
         ),
+        "MercenaryDisabledUniques.dat": File(
+            fields=(
+                Field(
+                    name="UniqueName",
+                    type="ref|out",
+                    key="Words.dat",
+                ),
+            ),
+        ),
         "MercenaryFlavourText.dat": File(
             fields=(
                 Field(
@@ -23876,7 +23897,7 @@ specification = Specification(
                     key="Inventories.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23888,7 +23909,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -23936,7 +23957,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -23977,15 +23998,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24019,11 +24040,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -24083,7 +24104,7 @@ specification = Specification(
                     key="MtxTypeGameSpecific.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24121,11 +24142,11 @@ specification = Specification(
                     key="GrantedEffectsPerLevel.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24134,7 +24155,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -24143,7 +24164,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -24163,15 +24184,15 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
             ),
@@ -24188,7 +24209,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24201,7 +24222,7 @@ specification = Specification(
                     key="MtxTypeGameSpecific.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24215,7 +24236,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24258,15 +24279,15 @@ specification = Specification(
                     file_ext=".bk2",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -24284,40 +24305,40 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24344,35 +24365,35 @@ specification = Specification(
                     key="MicrotransactionPeriodicCharacterEffectVariations.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -24412,7 +24433,7 @@ specification = Specification(
                     key="WindowCursors.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="short",
                 ),
             ),
@@ -24432,7 +24453,7 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -24452,7 +24473,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -24466,7 +24487,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24478,7 +24499,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24498,11 +24519,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24510,7 +24531,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24518,31 +24539,31 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24575,7 +24596,7 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -24583,7 +24604,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -24601,7 +24622,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -24633,47 +24654,47 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24698,23 +24719,23 @@ specification = Specification(
                     key="MiscBeams.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -24732,35 +24753,35 @@ specification = Specification(
                     key="Rarity.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -24802,7 +24823,7 @@ specification = Specification(
                     key="MicrotransactionOnKillBeams.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24816,7 +24837,7 @@ specification = Specification(
                     key="MicrotransactionCounters.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -24843,7 +24864,7 @@ specification = Specification(
                     type="uint",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24867,7 +24888,7 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -24897,7 +24918,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -24912,7 +24933,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -24928,11 +24949,11 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -24972,11 +24993,11 @@ specification = Specification(
                     key="ItemFrameType.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -24989,7 +25010,7 @@ specification = Specification(
                     key="MtxTypeGameSpecific.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25003,11 +25024,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25020,11 +25041,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -25040,7 +25061,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25071,23 +25092,23 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25095,19 +25116,19 @@ specification = Specification(
         "MicrotransactionSlotAdditionalDefaultOptions.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -25135,11 +25156,11 @@ specification = Specification(
         "MicrotransactionTiers.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -25153,7 +25174,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25161,11 +25182,11 @@ specification = Specification(
         "MiniQuestStates.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -25174,7 +25195,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25194,11 +25215,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -25206,15 +25227,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25222,8 +25243,9 @@ specification = Specification(
         "MinionDoublingStatTypes.dat": File(
             fields=(
                 Field(
-                    name="Id",
+                    name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="Stat",
@@ -25259,47 +25281,47 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -25327,7 +25349,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25348,7 +25370,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25375,7 +25397,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -25384,7 +25406,7 @@ specification = Specification(
                     key="PreloadGroups.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25402,11 +25424,11 @@ specification = Specification(
                     key="MiscBeams.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25424,15 +25446,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -25451,15 +25473,15 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25468,7 +25490,7 @@ specification = Specification(
                     key="PreloadGroups.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -25478,7 +25500,7 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -25495,7 +25517,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25523,7 +25545,7 @@ specification = Specification(
                     type="uint",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25544,11 +25566,11 @@ specification = Specification(
                     key="MiscObjects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25578,33 +25600,33 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25623,15 +25645,15 @@ specification = Specification(
                     file_ext=".tdt",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -25653,7 +25675,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -25701,7 +25723,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -25746,7 +25768,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -25774,7 +25796,7 @@ specification = Specification(
                     key="ModSellPriceTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -25966,7 +25988,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -25979,7 +26001,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26124,25 +26146,25 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="GrantedEffects.dat",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="GrantedEffects.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="DisplayGrantedEffects",
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -26353,11 +26375,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -26375,7 +26397,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -26408,7 +26430,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -26458,7 +26480,7 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26493,7 +26515,7 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -26512,19 +26534,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -26553,7 +26575,7 @@ specification = Specification(
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26562,7 +26584,7 @@ specification = Specification(
                     key="NearbyMonsterConditions.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -26571,11 +26593,11 @@ specification = Specification(
                     key="MultiPartAchievementConditions.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -26589,7 +26611,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -26607,11 +26629,11 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26620,11 +26642,11 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26633,7 +26655,7 @@ specification = Specification(
                     key="Rarity.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -26642,7 +26664,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26651,7 +26673,7 @@ specification = Specification(
                     key="Animation.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26665,11 +26687,11 @@ specification = Specification(
                     key="ActiveSkills.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -26699,7 +26721,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -26713,15 +26735,15 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -26730,19 +26752,19 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -26755,7 +26777,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -26764,11 +26786,11 @@ specification = Specification(
                     key="MonsterHeightBrackets.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -26961,51 +26983,51 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -27014,23 +27036,23 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -27039,7 +27061,7 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -27053,7 +27075,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27062,11 +27084,11 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -27097,7 +27119,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -27110,7 +27132,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27140,11 +27162,11 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -27170,7 +27192,7 @@ specification = Specification(
                     key="Tags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27179,35 +27201,35 @@ specification = Specification(
                     key="PackFormation.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -27237,19 +27259,19 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -27272,15 +27294,15 @@ specification = Specification(
                     key="Animation.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -27376,15 +27398,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -27392,7 +27414,7 @@ specification = Specification(
         "MonsterSpawnerOverrides.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -27415,35 +27437,35 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -27557,15 +27579,15 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -27574,23 +27596,23 @@ specification = Specification(
                     description="in percent",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27604,7 +27626,7 @@ specification = Specification(
                     description="in percent",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -27702,7 +27724,7 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27721,31 +27743,31 @@ specification = Specification(
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27753,11 +27775,11 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -27796,16 +27818,16 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="AchievementItems.dat",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27819,7 +27841,7 @@ specification = Specification(
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27829,36 +27851,36 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -27870,7 +27892,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown22",
+                    name="Unknown22",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27879,43 +27901,43 @@ specification = Specification(
                     key="MonsterConditionalEffectPacks.dat",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown23",
+                    name="Unknown23",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown24",
+                    name="Unknown24",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown25",
+                    name="Unknown25",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown26",
+                    name="Unknown26",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown27",
+                    name="Unknown27",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown28",
+                    name="Unknown28",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown29",
+                    name="Unknown29",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27925,27 +27947,27 @@ specification = Specification(
                     file_ext=".ot, .otc",
                 ),
                 Field(
-                    name="Unknown30",
+                    name="Unknown30",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown31",
+                    name="Unknown31",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown32",
+                    name="Unknown32",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown33",
+                    name="Unknown33",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown34",
+                    name="Unknown34",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -27953,7 +27975,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -27970,7 +27992,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -27999,27 +28021,27 @@ specification = Specification(
         "MoveDaemon.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28028,115 +28050,115 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown22",
+                    name="Unknown22",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown23",
+                    name="Unknown23",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown24",
+                    name="Unknown24",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown25",
+                    name="Unknown25",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -28164,15 +28186,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -28193,7 +28215,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -28205,7 +28227,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -28213,11 +28235,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -28226,63 +28248,63 @@ specification = Specification(
                     key="ShopTag.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -28323,11 +28345,11 @@ specification = Specification(
                     key="MultiPartAchievements.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28340,7 +28362,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28353,15 +28375,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28398,7 +28420,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -28407,11 +28429,11 @@ specification = Specification(
                     key="MusicCategories.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28432,7 +28454,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -28459,7 +28481,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -28486,7 +28508,7 @@ specification = Specification(
                     file_ext=".ogg",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -28504,11 +28526,11 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28530,11 +28552,11 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28563,67 +28585,67 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28661,59 +28683,59 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28772,11 +28794,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28788,7 +28810,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28805,7 +28827,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28824,7 +28846,7 @@ specification = Specification(
                     key="NPCShop.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -28844,7 +28866,7 @@ specification = Specification(
                     key="NPCs.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28900,35 +28922,35 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -28937,11 +28959,11 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -28959,15 +28981,15 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -28976,23 +28998,23 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|generic",
                     key="NPCTalk.dat",
                 ),
@@ -29002,11 +29024,11 @@ specification = Specification(
                     key="Inventories.dat",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -29018,7 +29040,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -29034,7 +29056,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -29072,7 +29094,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -29080,15 +29102,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29102,11 +29124,11 @@ specification = Specification(
                     key="NPCPortraits.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -29115,7 +29137,7 @@ specification = Specification(
                     key="MiscCooldowns.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -29150,11 +29172,11 @@ specification = Specification(
                     key="NPCVendorDialogueConditions.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29181,15 +29203,15 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29231,7 +29253,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29249,7 +29271,7 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|generic",
                     key="NPCs.dat",
                 ),
@@ -29264,7 +29286,7 @@ specification = Specification(
                     key="NPCDialogueStyles.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -29277,11 +29299,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -29303,7 +29325,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29311,11 +29333,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -29345,11 +29367,11 @@ specification = Specification(
                     key="NecropolisUniqueCrafts.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29367,7 +29389,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -29387,7 +29409,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29423,7 +29445,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29441,7 +29463,7 @@ specification = Specification(
                     key="NecropolisCraftItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -29620,7 +29642,7 @@ specification = Specification(
                     key="NecropolisPacks.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -29659,11 +29681,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -29671,19 +29693,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -29764,11 +29786,11 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -29780,23 +29802,23 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -29847,15 +29869,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -30022,7 +30044,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -30095,19 +30117,19 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -30189,11 +30211,11 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -30209,7 +30231,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -30244,7 +30266,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -30349,7 +30371,7 @@ specification = Specification(
                     key="PassiveSkillMasteryEffects.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -30381,11 +30403,11 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -30586,19 +30608,19 @@ specification = Specification(
                     key="PassiveSkillTreeConnectionArt.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -30606,7 +30628,7 @@ specification = Specification(
         "PassiveSkillTreeGroupBackgroundArt.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -30673,11 +30695,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -30686,7 +30708,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -30748,7 +30770,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -30782,7 +30804,7 @@ specification = Specification(
                     key="PassiveSkillTreeNodeFrameArt.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="PassiveSkillTreeNodeFrameArt.dat",
                 ),
@@ -30792,7 +30814,7 @@ specification = Specification(
                     key="PassiveSkillTreeNodeFrameArt.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -30864,63 +30886,63 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -30938,12 +30960,12 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="PassiveSkillTreeUIArt.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="PassiveSkillTreeUIArt.dat",
                 ),
@@ -30957,11 +30979,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -31098,7 +31120,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31196,7 +31218,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31204,11 +31226,11 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31222,15 +31244,15 @@ specification = Specification(
                     key="AtlasPassiveSkillSubTrees.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31416,19 +31438,19 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
@@ -31442,19 +31464,19 @@ specification = Specification(
                     key="GrantedEffectsPerLevel.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31497,7 +31519,7 @@ specification = Specification(
                     key="BuffDefinitions.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31515,7 +31537,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31528,7 +31550,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -31571,7 +31593,7 @@ specification = Specification(
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -31584,7 +31606,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -31618,7 +31640,7 @@ specification = Specification(
                     key="MiscEffectPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31703,7 +31725,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31713,7 +31735,7 @@ specification = Specification(
                     file_ext=".ot, .otc",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31747,19 +31769,19 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31773,11 +31795,11 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31805,7 +31827,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -31826,7 +31848,7 @@ specification = Specification(
                     key="Projectiles.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31869,7 +31891,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31878,11 +31900,11 @@ specification = Specification(
                     key="QuestType.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -31891,7 +31913,7 @@ specification = Specification(
                     key="QuestTrackerGroup.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31914,7 +31936,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -31928,7 +31950,7 @@ specification = Specification(
                     key="NPCs.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -31959,24 +31981,24 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -31994,15 +32016,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32024,7 +32046,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32033,11 +32055,11 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -32046,23 +32068,23 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -32075,7 +32097,7 @@ specification = Specification(
                     key="QuestRewardOffers.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32093,19 +32115,19 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
@@ -32113,11 +32135,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -32126,31 +32148,31 @@ specification = Specification(
                     key="Archetypes.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -32181,7 +32203,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -32194,7 +32216,7 @@ specification = Specification(
                     key="MapPins.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32212,19 +32234,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32233,7 +32255,7 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -32253,7 +32275,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32271,7 +32293,7 @@ specification = Specification(
                     key="Quest.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32280,7 +32302,7 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32293,7 +32315,7 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -32324,7 +32346,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -32381,19 +32403,19 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32402,15 +32424,15 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -32447,7 +32469,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32455,7 +32477,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32500,17 +32522,17 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|generic",
                     key="Realms.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|generic",
                     key="Realms.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32581,7 +32603,7 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32589,15 +32611,15 @@ specification = Specification(
         "RelicInventoryLayout.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32625,7 +32647,7 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32654,55 +32676,55 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32764,11 +32786,11 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -32782,7 +32804,7 @@ specification = Specification(
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32804,11 +32826,11 @@ specification = Specification(
                     key="DaemonSpawningData.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32835,7 +32857,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -32843,7 +32865,7 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -32885,11 +32907,11 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -32902,16 +32924,16 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|generic",
                     key="Rulesets.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -32919,19 +32941,19 @@ specification = Specification(
         "RunicCircles.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -32993,7 +33015,7 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
                 Field(
@@ -33005,7 +33027,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33023,7 +33045,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -33036,11 +33058,11 @@ specification = Specification(
                     key="SanctumFloors.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -33256,11 +33278,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33274,7 +33296,7 @@ specification = Specification(
                     key="SanctumPersistentEffects.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -33286,15 +33308,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33313,19 +33335,19 @@ specification = Specification(
                     key="SanctumPersistentEffects.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33341,11 +33363,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33359,7 +33381,7 @@ specification = Specification(
                     key="SessionQuestFlags.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33367,7 +33389,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33375,7 +33397,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
                 Field(
@@ -33384,11 +33406,11 @@ specification = Specification(
                     key="SanctumRooms.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -33485,7 +33507,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -33542,19 +33564,19 @@ specification = Specification(
                     key="DroneTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33562,17 +33584,17 @@ specification = Specification(
         "SentinelPassiveStats.dat": File(
             fields=(
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33597,7 +33619,7 @@ specification = Specification(
                     key="DroneTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33613,7 +33635,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -33622,15 +33644,15 @@ specification = Specification(
                     key="SentinelPassiveStats.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -33639,15 +33661,15 @@ specification = Specification(
                     key="SentinelPassiveTypes.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33655,11 +33677,11 @@ specification = Specification(
         "SentinelPowerExpLevels.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -33681,7 +33703,7 @@ specification = Specification(
                     key="DroneTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33697,11 +33719,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -33717,7 +33739,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="ItemClasses.dat",
                 ),
@@ -33731,7 +33753,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -33776,8 +33798,9 @@ specification = Specification(
         "ShaperApparitionAbility.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Index",
                     type="int",
+                    unique=True,
                 ),
                 Field(
                     name="GrantedEffect",
@@ -33841,7 +33864,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -33849,12 +33872,12 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|generic",
                     key="ShopTag.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -33889,7 +33912,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -33920,11 +33943,11 @@ specification = Specification(
                     key="BuffTemplates.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -33943,7 +33966,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -33956,7 +33979,7 @@ specification = Specification(
                     key="ShrineSounds.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33969,7 +33992,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -33987,7 +34010,7 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -34001,7 +34024,7 @@ specification = Specification(
                     key="MonsterPacks.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -34060,31 +34083,31 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34098,19 +34121,19 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -34152,7 +34175,7 @@ specification = Specification(
                     key="BuffVisualsArtVariations.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -34298,15 +34321,15 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -34382,7 +34405,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34411,7 +34434,7 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34419,19 +34442,19 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -34454,19 +34477,19 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -34475,43 +34498,43 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag10",
+                    name="Flag10",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -34562,15 +34585,15 @@ specification = Specification(
                     key="ItemVisualEffect.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -34632,11 +34655,11 @@ specification = Specification(
                     file_ext=".ogg",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -34688,59 +34711,59 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -34757,7 +34780,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34771,19 +34794,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -34791,11 +34814,11 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -34813,7 +34836,7 @@ specification = Specification(
                     key="ClientStrings.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34866,7 +34889,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                 ),
             ),
@@ -34884,7 +34907,7 @@ specification = Specification(
                     key="LakeRooms.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34919,7 +34942,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -34945,7 +34968,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -34966,11 +34989,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -35019,11 +35042,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -35059,11 +35082,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35083,7 +35106,7 @@ specification = Specification(
                     file_ext=".epk",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35121,27 +35144,27 @@ specification = Specification(
                     key="StatisticTrackingMapDevices.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -35154,7 +35177,7 @@ specification = Specification(
                     key="HideoutDoodads.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -35170,23 +35193,23 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -35199,7 +35222,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -35217,23 +35240,23 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35247,11 +35270,11 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -35260,7 +35283,7 @@ specification = Specification(
                     key="ItemVisualIdentity.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35268,7 +35291,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35282,11 +35305,11 @@ specification = Specification(
                     key="StatisticTrackingMicrotransactionCounterType.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35355,7 +35378,7 @@ specification = Specification(
                     key="PassiveSkillStatCategories.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35391,7 +35414,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35423,15 +35446,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35444,11 +35467,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35470,27 +35493,27 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35507,19 +35530,19 @@ specification = Specification(
                     key="Chests.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -35554,23 +35577,23 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35584,31 +35607,31 @@ specification = Specification(
                     key="BuffVisuals.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -35626,7 +35649,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -35635,11 +35658,11 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35658,7 +35681,7 @@ specification = Specification(
                     key="SummonedSpecificMonstersOnDeath.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35675,21 +35698,21 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|float",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|ref|string",
                 ),
             ),
@@ -35720,15 +35743,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -35790,31 +35813,31 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -35840,19 +35863,19 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -35962,27 +35985,27 @@ specification = Specification(
         "TableCharge.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -35996,83 +36019,83 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -36093,87 +36116,87 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag4",
+                    name="Flag4",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag5",
+                    name="Flag5",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Flag6",
+                    name="Flag6",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag7",
+                    name="Flag7",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -36181,11 +36204,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag8",
+                    name="Flag8",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag9",
+                    name="Flag9",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -36193,39 +36216,39 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -36277,11 +36300,11 @@ specification = Specification(
                     key="MonsterPacks.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -36290,19 +36313,19 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -36334,23 +36357,23 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -36363,15 +36386,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -36413,7 +36436,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -36446,11 +36469,11 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -36472,15 +36495,15 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -36498,16 +36521,16 @@ specification = Specification(
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -36516,33 +36539,33 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -36569,11 +36592,11 @@ specification = Specification(
                     file_ext=".dds",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="ref|string",
                 ),
             ),
@@ -36591,15 +36614,15 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -36647,19 +36670,19 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|byte",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -36678,27 +36701,27 @@ specification = Specification(
                     file_ext=".dgr",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -36743,7 +36766,7 @@ specification = Specification(
                     key="MonsterVarieties.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -36767,11 +36790,11 @@ specification = Specification(
                     key="MiscAnimated.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="Mods.dat",
                 ),
@@ -36809,11 +36832,11 @@ specification = Specification(
                     key="TradeMarketCategoryGroups.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -36892,27 +36915,27 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data2",
+                    name="Data2",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data3",
+                    name="Data3",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Data4",
+                    name="Data4",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -36920,61 +36943,61 @@ specification = Specification(
         "TriggerBeam.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Keys0",
+                    name="Keys0",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MiscBeams.dat",
                 ),
                 Field(
-                    name="Keys1",
+                    name="Keys1",  # generated (unstable)
                     type="ref|list|ref|out",
                     key="MiscBeams.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -36987,19 +37010,19 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -37012,7 +37035,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="float",
                 ),
                 Field(
@@ -37021,7 +37044,7 @@ specification = Specification(
                     key="ActionTypes.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="float",
                 ),
             ),
@@ -37061,7 +37084,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37075,27 +37098,27 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -37120,7 +37143,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="Stats.dat",
                 ),
@@ -37182,7 +37205,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -37194,19 +37217,19 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -37249,7 +37272,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37275,11 +37298,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37333,15 +37356,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -37384,7 +37407,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37397,11 +37420,11 @@ specification = Specification(
         "UltimatumLifeScalingPerLevel.dat": File(
             fields=(
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -37428,7 +37451,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),
@@ -37466,7 +37489,7 @@ specification = Specification(
                     key="UltimatumModifiers.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37509,7 +37532,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37521,7 +37544,7 @@ specification = Specification(
                     type="ref|list|ref|string",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37559,11 +37582,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37612,7 +37635,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -37622,7 +37645,7 @@ specification = Specification(
                     file_ext=".ao",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37698,7 +37721,7 @@ specification = Specification(
                     key="FlavourText.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -37729,11 +37752,11 @@ specification = Specification(
                     key="UniqueStashTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37791,7 +37814,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37839,62 +37862,62 @@ specification = Specification(
                     key="VillageJobTypes.dat",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key3",
+                    name="Key3",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key4",
+                    name="Key4",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key5",
+                    name="Key5",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key6",
+                    name="Key6",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key7",
+                    name="Key7",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key8",
+                    name="Key8",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key9",
+                    name="Key9",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key10",
+                    name="Key10",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
                 Field(
-                    name="Key11",
+                    name="Key11",  # generated (unstable)
                     type="ref|out",
                     key="NPCTextAudio.dat",
                 ),
@@ -37907,11 +37930,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37919,15 +37942,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -37964,11 +37987,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -37989,7 +38012,7 @@ specification = Specification(
                     key="VillageExports.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38038,7 +38061,7 @@ specification = Specification(
                     key="Stats.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -38056,7 +38079,7 @@ specification = Specification(
                     key="VillageJobTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38094,15 +38117,15 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38141,7 +38164,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38158,7 +38181,7 @@ specification = Specification(
                     key="VillageExports.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38204,7 +38227,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38212,7 +38235,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38220,7 +38243,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38248,7 +38271,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -38260,11 +38283,11 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38272,7 +38295,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -38280,7 +38303,7 @@ specification = Specification(
                     type="float",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                 ),
             ),
@@ -38388,7 +38411,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38410,7 +38433,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -38437,7 +38460,7 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38515,27 +38538,27 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag3",
+                    name="Flag3",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38616,7 +38639,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38624,7 +38647,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38632,7 +38655,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38649,7 +38672,7 @@ specification = Specification(
                     key="ItemClasses.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38662,23 +38685,23 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38690,7 +38713,7 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38771,7 +38794,7 @@ specification = Specification(
                     key="BaseItemTypes.dat",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38806,7 +38829,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38830,11 +38853,11 @@ specification = Specification(
                     file_ext=".bmp",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -38852,7 +38875,7 @@ specification = Specification(
                     type="bool",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -38913,175 +38936,175 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown14",
+                    name="Unknown14",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown15",
+                    name="Unknown15",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown16",
+                    name="Unknown16",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown17",
+                    name="Unknown17",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown18",
+                    name="Unknown18",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown19",
+                    name="Unknown19",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown20",
+                    name="Unknown20",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown21",
+                    name="Unknown21",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown22",
+                    name="Unknown22",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown23",
+                    name="Unknown23",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown24",
+                    name="Unknown24",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown25",
+                    name="Unknown25",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown26",
+                    name="Unknown26",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown27",
+                    name="Unknown27",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown28",
+                    name="Unknown28",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown29",
+                    name="Unknown29",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown30",
+                    name="Unknown30",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown31",
+                    name="Unknown31",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown32",
+                    name="Unknown32",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown33",
+                    name="Unknown33",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown34",
+                    name="Unknown34",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown35",
+                    name="Unknown35",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown36",
+                    name="Unknown36",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown37",
+                    name="Unknown37",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown38",
+                    name="Unknown38",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown39",
+                    name="Unknown39",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown40",
+                    name="Unknown40",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|int",
                 ),
             ),
@@ -39123,11 +39146,11 @@ specification = Specification(
                     type="ushort",
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39147,7 +39170,7 @@ specification = Specification(
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39161,16 +39184,16 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Key0",
+                    name="Key0",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
                 Field(
-                    name="Key1",
+                    name="Key1",  # generated (unstable)
                     type="ref|out",
                     key="QuestFlags.dat",
                 ),
@@ -39218,7 +39241,7 @@ specification = Specification(
                     key="Mods.dat",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39227,7 +39250,7 @@ specification = Specification(
                     key="WorldAreas.dat",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
@@ -39248,11 +39271,11 @@ specification = Specification(
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39289,7 +39312,7 @@ specification = Specification(
                     file_ext=".tsi",
                 ),
                 Field(
-                    name="Key2",
+                    name="Key2",  # generated (unstable)
                     type="ref|out",
                 ),
                 Field(
@@ -39322,7 +39345,7 @@ specification = Specification(
                     key_id="Id",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39331,7 +39354,7 @@ specification = Specification(
                     key="Environments.dat",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39340,27 +39363,27 @@ specification = Specification(
                     key="TerrainPlugins.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Flag2",
+                    name="Flag2",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown11",
+                    name="Unknown11",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Data0",
+                    name="Data0",  # generated (unstable)
                     type="ref|list|int",
                 ),
                 Field(
@@ -39369,7 +39392,7 @@ specification = Specification(
                     key="WorldAreaLeagueChances.dat",
                 ),
                 Field(
-                    name="Unknown12",
+                    name="Unknown12",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39383,7 +39406,7 @@ specification = Specification(
                     key="Rulesets.dat",
                 ),
                 Field(
-                    name="Unknown13",
+                    name="Unknown13",  # generated (unstable)
                     type="int",
                 ),
                 Field(
@@ -39396,7 +39419,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Data1",
+                    name="Data1",  # generated (unstable)
                     type="ref|list|byte",
                 ),
             ),
@@ -39455,35 +39478,35 @@ specification = Specification(
                     unique=True,
                 ),
                 Field(
-                    name="Unknown0",
+                    name="Unknown0",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
-                    name="Unknown1",
+                    name="Unknown1",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown2",
+                    name="Unknown2",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown3",
+                    name="Unknown3",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown4",
+                    name="Unknown4",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown5",
+                    name="Unknown5",  # generated (unstable)
                     type="float",
                 ),
                 Field(
-                    name="Unknown6",
+                    name="Unknown6",  # generated (unstable)
                     type="ref|string",
                 ),
                 Field(
@@ -39492,23 +39515,23 @@ specification = Specification(
                     key="SoundEffects.dat",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
                 Field(
-                    name="Unknown7",
+                    name="Unknown7",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown8",
+                    name="Unknown8",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown9",
+                    name="Unknown9",  # generated (unstable)
                     type="int",
                 ),
                 Field(
-                    name="Unknown10",
+                    name="Unknown10",  # generated (unstable)
                     type="int",
                 ),
             ),
@@ -39525,7 +39548,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag0",
+                    name="Flag0",  # generated (unstable)
                     type="bool",
                 ),
             ),

@@ -144,7 +144,11 @@ def _convert_column(table_name: str, column, name_generator: UnknownColumnNameGe
         custom_attribute = CustomizedField()
 
     spec = "                Field(\n"
-    spec += f'                    name="{column_name}",\n'
+    if column.name:
+        spec += f'                    name="{column_name}",\n'
+    else:
+        # specify column at https://github.com/poe-tool-dev/dat-schema and re-import
+        spec += f'                    name="{column_name}", # generated (unstable)\n'
     spec += f'                    type="{column_type}",\n'
     if column.references and not column.type == "enumrow":
         spec += f'                    key="{column.references.table}.dat",\n'
