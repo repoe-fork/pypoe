@@ -407,6 +407,7 @@ virtual_fields_mappings = {
                 ),
             },
             "Mods": [
+                Alias("IsEssenceOnlyModifier", "IsUnscalable"),
                 Zip(
                     "SpawnWeight",
                     ("SpawnWeight_TagsKeys", "SpawnWeight_Values"),
