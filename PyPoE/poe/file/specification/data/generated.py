@@ -16185,6 +16185,7 @@ specification = Specification(
                 Field(
                     name="LifeforceTypes",
                     type="ref|list|int",
+                    enum="LIFEFORCE_TYPES",
                 ),
                 Field(
                     name="LifeforceCosts",
@@ -16220,6 +16221,14 @@ specification = Specification(
                     name="SacredBlossomCost",
                     fields=("SacredCost",),
                     alias=True,
+                ),
+                VirtualField(
+                    name="Lifeforce",
+                    fields=(
+                        "LifeforceTypes",
+                        "LifeforceCosts",
+                    ),
+                    zip=True,
                 ),
             ),
         ),
@@ -23654,6 +23663,23 @@ specification = Specification(
                     key="MercenaryBuildStatsCategories.dat",
                 ),
             ),
+            virtual_fields=(
+                VirtualField(
+                    name="Value1",
+                    fields=("Level24",),
+                    alias=True,
+                ),
+                VirtualField(
+                    name="Value2",
+                    fields=("Level68",),
+                    alias=True,
+                ),
+                VirtualField(
+                    name="Value3",
+                    fields=("Level84",),
+                    alias=True,
+                ),
+            ),
         ),
         "MercenaryBuildStatsCategories.dat": File(
             fields=(
@@ -26164,7 +26190,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag1",  # generated (unstable)
+                    name="Flag1",
                     type="bool",
                 ),
             ),

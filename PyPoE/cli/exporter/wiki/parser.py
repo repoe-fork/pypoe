@@ -80,7 +80,6 @@ from PyPoE.poe.file.translations import (
     MissingIdentifierWarning,
     TranslationFileCache,
     get_custom_translation_file,
-    get_hardcoded_translation_file,
     install_data_dependant_quantifiers,
 )
 from PyPoE.poe.sim.mods import get_mod_translation_file
@@ -104,261 +103,16 @@ __all__ = [
 
 DEFAULT_INDENT = 32
 
+_LANG = {
+    "English": {
+        "Hidden": "Hidden",
+    },
+}
+
 _inter_wiki_map = {
     # Important: These patterns must NOT contain any capturing groups
     # or else replacement will have buggy results!
     "English": (
-        #
-        # Support gems
-        #
-        (
-            "(?<=level [0-9] |evel [0-9][0-9] )Added Chaos Damage",
-            {"link": "Added Chaos Damage Support"},
-        ),
-        (
-            "(?<=level [0-9] |evel [0-9][0-9] )Added Cold Damage",
-            {"link": "Added Cold Damage Support"},
-        ),
-        (
-            "(?<=level [0-9] |evel [0-9][0-9] )Added Fire Damage",
-            {"link": "Added Fire Damage Support"},
-        ),
-        (
-            "(?<=level [0-9] |evel [0-9][0-9] )Added Lightning Damage",
-            {"link": "Added Lightning Damage Support"},
-        ),
-        ("(?<=[0-9] )Additional Accuracy", {"link": "Additional Accuracy Support"}),
-        ("(?<=[0-9] )Advanced Traps", {"link": "Advanced Traps Support"}),
-        ("(?<=[0-9] )Ancestral Call", {"link": "Ancestral Call Support"}),
-        ("(?<=[0-9] )Annihilation", {"link": "Annihilation Support"}),
-        ("(?<=[0-9] )Arcane Surge", {"link": "Arcane Surge Support"}),
-        ("(?<=[0-9] )Archmage", {"link": "Archmage Support"}),
-        ("(?<=[0-9] )Arrogance", {"link": "Arrogance Support"}),
-        ("(?<=[0-9] )Arrow Nova", {"link": "Arrow Nova Support"}),
-        ("(?<=[0-9] )Ballista Totem", {"link": "Ballista Totem Support"}),
-        ("(?<=[0-9] )Barrage", {"link": "Barrage Support"}),
-        ("(?<=[0-9] )Behead", {"link": "Behead Support"}),
-        ("(?<=[0-9] )Blasphemy", {"link": "Blasphemy Support"}),
-        ("(?<=[0-9] )Blastchain Mine", {"link": "Blastchain Mine Support"}),
-        ("(?<=[0-9] )Blessed Call", {"link": "Blessed Call Support"}),
-        ("(?<=[0-9] )Blind", {"link": "Blind Support"}),
-        ("(?<=[0-9] )Block Chance Reduction", {"link": "Block Chance Reduction Support"}),
-        ("(?<=[0-9] )Bloodlust", {"link": "Bloodlust Support"}),
-        ("(?<=[0-9] )Bloodsoaked Banner", {"link": "Bloodsoaked Banner Support"}),
-        ("(?<=[0-9] )Bloodthirst", {"link": "Bloodthirst Support"}),
-        ("(?<=[0-9] )Bonechill", {"link": "Bonechill Support"}),
-        ("(?<=[0-9] )Bonespire", {"link": "Bonespire Support"}),
-        ("(?<=[0-9] )Brutality", {"link": "Brutality Support"}),
-        ("(?<=[0-9] )Burning Damage", {"link": "Burning Damage Support"}),
-        ("(?<=[0-9] )Cast On Critical Strike", {"link": "Cast On Critical Strike Support"}),
-        ("(?<=[0-9] )Cast on Death", {"link": "Cast on Death Support"}),
-        ("(?<=[0-9] )Cast on Melee Kill", {"link": "Cast on Melee Kill Support"}),
-        ("(?<=[0-9] )Cast on Ward Break", {"link": "Cast on Ward Break Support"}),
-        ("(?<=[0-9] )Cast when Damage Taken", {"link": "Cast when Damage Taken Support"}),
-        ("(?<=[0-9] )Cast when Stunned", {"link": "Cast when Stunned Support"}),
-        ("(?<=[0-9] )Cast while Channelling", {"link": "Cast while Channelling Support"}),
-        ("(?<=[0-9] )Chain", {"link": "Chain Support"}),
-        ("(?<=[0-9] )Chance to Bleed", {"link": "Chance to Bleed Support"}),
-        ("(?<=[0-9] )Chance to Flee", {"link": "Chance to Flee Support"}),
-        ("(?<=[0-9] )Chance to Poison", {"link": "Chance to Poison Support"}),
-        ("(?<=[0-9] )Charged Mines", {"link": "Charged Mines Support"}),
-        ("(?<=[0-9] )Charged Traps", {"link": "Charged Traps Support"}),
-        ("(?<=[0-9] )Close Combat", {"link": "Close Combat Support"}),
-        ("(?<=[0-9] )Cluster Traps", {"link": "Cluster Traps Support"}),
-        ("(?<=[0-9] )Cold Penetration", {"link": "Cold Penetration Support"}),
-        ("(?<=[0-9] )Cold to Fire", {"link": "Cold to Fire Support"}),
-        ("(?<=[0-9] )Combustion", {"link": "Combustion Support"}),
-        ("(?<=[0-9] )Communion", {"link": "Communion Support"}),
-        ("(?<=[0-9] )Companionship", {"link": "Companionship Support"}),
-        ("(?<=[0-9] )Concentrated Effect", {"link": "Concentrated Effect Support"}),
-        ("(?<=[0-9] )Congregation", {"link": "Congregation Support"}),
-        ("(?<=[0-9] )Controlled Blaze", {"link": "Controlled Blaze Support"}),
-        ("(?<=[0-9] )Controlled Destruction", {"link": "Controlled Destruction Support"}),
-        ("(?<=[0-9] )Cooldown Recovery", {"link": "Cooldown Recovery Support"}),
-        ("(?<=[0-9] )Corrupting Cry", {"link": "Corrupting Cry Support"}),
-        ("(?<=[0-9] )Coursing Current", {"link": "Coursing Current Support"}),
-        ("(?<=[0-9] )Critical Strike Affliction", {"link": "Critical Strike Affliction Support"}),
-        ("(?<=[0-9] )Cruelty", {"link": "Cruelty Support"}),
-        ("(?<=[0-9] )Crystalfall", {"link": "Crystalfall Support"}),
-        ("(?<=[0-9] )Culling Strike", {"link": "Culling Strike Support"}),
-        ("(?<=[0-9] )Cull the Weak", {"link": "Cull the Weak Support"}),
-        ("(?<=[0-9] )Cursed Ground", {"link": "Cursed Ground Support"}),
-        ("(?<=[0-9] )Damage on Full Life", {"link": "Damage on Full Life Support"}),
-        ("(?<=[0-9] )Deadly Ailments", {"link": "Deadly Ailments Support"}),
-        ("(?<=[0-9] )Decay", {"link": "Decay Support"}),
-        ("(?<=[0-9] )Devour", {"link": "Devour Support"}),
-        ("(?<=[0-9] )Divine Sentinel", {"link": "Divine Sentinel Support"}),
-        ("(?<=[0-9] )Eclipse", {"link": "Eclipse Support"}),
-        ("(?<=[0-9] )Efficacy", {"link": "Efficacy Support"}),
-        ("(?<=[0-9] )Eldritch Blasphemy", {"link": "Eldritch Blasphemy Support"}),
-        ("(?<=[0-9] )Elemental Army", {"link": "Elemental Army Support"}),
-        (
-            "(?<=[0-9] )Elemental Damage with Attacks",
-            {"link": "Elemental Damage with Attacks Support"},
-        ),
-        ("(?<=[0-9] )Elemental Focus", {"link": "Elemental Focus Support"}),
-        ("(?<=[0-9] )Elemental Penetration", {"link": "Elemental Penetration Support"}),
-        ("(?<=[0-9] )Elemental Proliferation", {"link": "Elemental Proliferation Support"}),
-        ("(?<=[0-9] )Empower", {"link": "Empower Support"}),
-        (
-            "(?<=[0-9] )Endurance Charge on Melee Stun",
-            {"link": "Endurance Charge on Melee Stun Support"},
-        ),
-        ("(?<=[0-9] )Energy Leech", {"link": "Energy Leech Support"}),
-        ("(?<=[0-9] )Enhance", {"link": "Enhance Support"}),
-        ("(?<=[0-9] )Enlighten", {"link": "Enlighten Support"}),
-        ("(?<=[0-9] )Eternal Blessing", {"link": "Eternal Blessing Support"}),
-        ("(?<=[0-9] )Excommunicate", {"link": "Excommunicate Support"}),
-        ("(?<=[0-9] )Exemplar", {"link": "Exemplar Support"}),
-        ("(?<=[0-9] )Expert Retaliation", {"link": "Expert Retaliation Support"}),
-        ("(?<=[0-9] )Faster Attacks", {"link": "Faster Attacks Support"}),
-        ("(?<=[0-9] )Faster Casting", {"link": "Faster Casting Support"}),
-        ("(?<=[0-9] )Faster Projectiles", {"link": "Faster Projectiles Support"}),
-        ("(?<=[0-9] )Feeding Frenzy", {"link": "Feeding Frenzy Support"}),
-        ("(?<=[0-9] )Fire Penetration", {"link": "Fire Penetration Support"}),
-        ("(?<=[0-9] )Fissure", {"link": "Fissure Support"}),
-        ("(?<=[0-9] )Fist of War", {"link": "Fist of War Support"}),
-        ("(?<=[0-9] )Flamewood", {"link": "Flamewood Support"}),
-        ("(?<=[0-9] )Focused Ballista", {"link": "Focused Ballista Support"}),
-        ("(?<=[0-9] )Focused Channelling", {"link": "Focused Channelling Support"}),
-        ("(?<=[0-9] )Fork", {"link": "Fork Support"}),
-        ("(?<=[0-9] )Fortify", {"link": "Fortify Support"}),
-        ("(?<=[0-9] )Foulgrasp", {"link": "Foulgrasp Support"}),
-        ("(?<=[0-9] )Fresh Meat", {"link": "Fresh Meat Support"}),
-        ("(?<=[0-9] )Frigid Bond", {"link": "Frigid Bond Support"}),
-        ("(?<=[0-9] )Frostmage", {"link": "Frostmage Support"}),
-        ("(?<=[0-9] )Generosity", {"link": "Generosity Support"}),
-        ("(?<=[0-9] )Gluttony(?! of Elements)", {"link": "Gluttony Support"}),
-        ("(?<=[0-9] )Greater Ancestral Call", {"link": "Greater Ancestral Call Support"}),
-        ("(?<=[0-9] )Greater Chain", {"link": "Greater Chain Support"}),
-        ("(?<=[0-9] )Greater Devour", {"link": "Greater Devour Support"}),
-        ("(?<=[0-9] )Greater Fork", {"link": "Greater Fork Support"}),
-        ("(?<=[0-9] )Greater Kinetic Instability", {"link": "Greater Kinetic Instability Support"}),
-        (
-            "(?<=[0-9] )Greater Multiple Projectiles",
-            {"link": "Greater Multiple Projectiles Support"},
-        ),
-        ("(?<=[0-9] )Greater Multistrike", {"link": "Greater Multistrike Support"}),
-        ("(?<=[0-9] )Greater Spell Cascade", {"link": "Greater Spell Cascade Support"}),
-        ("(?<=[0-9] )Greater Spell Echo", {"link": "Greater Spell Echo Support"}),
-        ("(?<=[0-9] )Greater Unleash", {"link": "Greater Unleash Support"}),
-        ("(?<=[0-9] )Greater Volley", {"link": "Greater Volley Support"}),
-        ("(?<=[0-9] )Guardian's Blessing", {"link": "Guardian's Blessing Support"}),
-        ("(?<=[0-9] )Hex Bloom", {"link": "Hex Bloom Support"}),
-        ("(?<=[0-9] )Hexpass", {"link": "Hexpass Support"}),
-        ("(?<=[0-9] )Hextoad", {"link": "Hextoad Support"}),
-        ("(?<=[0-9] )Hextouch", {"link": "Hextouch Support"}),
-        ("(?<=[0-9] )High-Impact Mine", {"link": "High-Impact Mine Support"}),
-        ("(?<=[0-9] )Hiveborn", {"link": "Hiveborn Support"}),
-        ("(?<=[0-9] )Hypothermia", {"link": "Hypothermia Support"}),
-        ("(?<=[0-9] )Ice Bite", {"link": "Ice Bite Support"}),
-        ("(?<=[0-9] )Ignite Proliferation", {"link": "Ignite Proliferation Support"}),
-        ("(?<=[0-9] )Immolate", {"link": "Immolate Support"}),
-        ("(?<=[0-9] )Impale", {"link": "Impale Support"}),
-        ("(?<=[0-9] )Impending Doom", {"link": "Impending Doom Support"}),
-        ("(?<=[0-9] )Increased Area of Effect", {"link": "Increased Area of Effect Support"}),
-        ("(?<=[0-9] )Increased Critical Damage", {"link": "Increased Critical Damage Support"}),
-        ("(?<=[0-9] )Increased Critical Strikes", {"link": "Increased Critical Strikes Support"}),
-        ("(?<=[0-9] )Infernal Legion", {"link": "Infernal Legion Support"}),
-        ("(?<=[0-9] )Infused Channelling", {"link": "Infused Channelling Support"}),
-        ("(?<=[0-9] )Innervate", {"link": "Innervate Support"}),
-        ("(?<=[0-9] )Inspiration", {"link": "Inspiration Support"}),
-        ("(?<=[0-9] )Intensify", {"link": "Intensify Support"}),
-        ("(?<=[0-9] )Invention", {"link": "Invention Support"}),
-        ("(?<=[0-9] )Invert the Rules", {"link": "Invert the Rules Support"}),
-        ("(?<=[0-9] )Iron Grip", {"link": "Iron Grip Support"}),
-        ("(?<=[0-9] )Iron Will", {"link": "Iron Will Support"}),
-        ("(?<=[0-9] )Item Quantity", {"link": "Item Quantity Support"}),
-        ("(?<=[0-9] )Item Rarity", {"link": "Item Rarity Support"}),
-        ("(?<=[0-9] )Kinetic Instability", {"link": "Kinetic Instability Support"}),
-        ("(?<=[0-9] )Knockback", {"link": "Knockback Support"}),
-        ("(?<=[0-9] )Less Duration", {"link": "Less Duration Support"}),
-        ("(?<=[0-9] )Lethal Dose", {"link": "Lethal Dose Support"}),
-        ("(?<=[0-9] )Life Gain on Hit", {"link": "Life Gain on Hit Support"}),
-        ("(?<=[0-9] )Life Leech", {"link": "Life Leech Support"}),
-        ("(?<=[0-9] )Lifetap", {"link": "Lifetap Support"}),
-        ("(?<=[0-9] )Lightning Penetration", {"link": "Lightning Penetration Support"}),
-        ("(?<=[0-9] )Living Lightning", {"link": "Living Lightning Support"}),
-        ("(?<=[0-9] )Locus Mine", {"link": "Locus Mine Support"}),
-        ("(?<=[0-9] )Machinations", {"link": "Machinations Support"}),
-        ("(?<=[0-9] )Maim", {"link": "Maim Support"}),
-        ("(?<=[0-9] )Mana Leech", {"link": "Mana Leech Support"}),
-        ("(?<=[0-9] )Manaforged Arrows", {"link": "Manaforged Arrows Support"}),
-        ("(?<=[0-9] )Mark On Hit", {"link": "Mark On Hit Support"}),
-        ("(?<=[0-9] )Meat Shield", {"link": "Meat Shield Support"}),
-        ("(?<=[0-9] )Melee Physical Damage", {"link": "Melee Physical Damage Support"}),
-        ("(?<=[0-9] )Melee Splash", {"link": "Melee Splash Support"}),
-        ("(?<=[0-9] )Minefield", {"link": "Minefield Support"}),
-        ("(?<=[0-9] )Minion Damage", {"link": "Minion Damage Support"}),
-        ("(?<=[0-9] )Minion Life", {"link": "Minion Life Support"}),
-        ("(?<=[0-9] )Minion Speed", {"link": "Minion Speed Support"}),
-        ("(?<=[0-9] )Mirage Archer", {"link": "Mirage Archer Support"}),
-        ("(?<=[0-9] )Momentum", {"link": "Momentum Support"}),
-        ("(?<=[0-9] )More Duration", {"link": "More Duration Support"}),
-        ("(?<=[0-9] )Multiple Projectiles", {"link": "Multiple Projectiles Support"}),
-        ("(?<=[0-9] )Multiple Totems", {"link": "Multiple Totems Support"}),
-        ("(?<=[0-9] )Multiple Traps", {"link": "Multiple Traps Support"}),
-        ("(?<=[0-9] )Multistrike", {"link": "Multistrike Support"}),
-        ("(?<=[0-9] )Nightblade", {"link": "Nightblade Support"}),
-        ("(?<=[0-9] )Overcharge", {"link": "Overcharge Support"}),
-        ("(?<=[0-9] )Overexertion", {"link": "Overexertion Support"}),
-        ("(?<=[0-9] )Overheat", {"link": "Overheat Support"}),
-        ("(?<=[0-9] )Overloaded Intensity", {"link": "Overloaded Intensity Support"}),
-        ("(?<=[0-9] )Pacifism", {"link": "Pacifism Support"}),
-        ("(?<=[0-9] )Physical to Lightning", {"link": "Physical to Lightning Support"}),
-        ("(?<=[0-9] )Pierce", {"link": "Pierce Support"}),
-        ("(?<=[0-9] )Pinpoint", {"link": "Pinpoint Support"}),
-        ("(?<=[0-9] )Point Blank", {"link": "Point Blank Support"}),
-        ("(?<=[0-9] )Power Charge On Critical", {"link": "Power Charge On Critical Support"}),
-        ("(?<=[0-9] )Predator", {"link": "Predator Support"}),
-        ("(?<=[0-9] )Prismatic Burst", {"link": "Prismatic Burst Support"}),
-        ("(?<=[0-9] )Pulverise", {"link": "Pulverise Support"}),
-        ("(?<=[0-9] )Pyre", {"link": "Pyre Support"}),
-        ("(?<=evel [0-9][0-9] |Level [0-9] )Rage(?! Vortex)", {"link": "Rage Support"}),
-        ("(?<=[0-9] )Returning Projectiles", {"link": "Returning Projectiles Support"}),
-        ("(?<=[0-9] )Rupture", {"link": "Rupture Support"}),
-        ("(?<=[0-9] )Ruthless", {"link": "Ruthless Support"}),
-        ("(?<=[0-9] )Sacred Wisps", {"link": "Sacred Wisps Support"}),
-        ("(?<=[0-9] )Sacrifice", {"link": "Sacrifice Support"}),
-        ("(?<=[0-9] )Sadism", {"link": "Sadism Support"}),
-        ("(?<=[0-9] )Scornful Herald", {"link": "Scornful Herald Support"}),
-        ("(?<=[0-9] )Second Wind", {"link": "Second Wind Support"}),
-        ("(?<=[0-9] )Shockwave", {"link": "Shockwave Support"}),
-        ("(?<=[0-9] )Slower Projectiles", {"link": "Slower Projectiles Support"}),
-        ("(?<=[0-9] )Spell Cascade", {"link": "Spell Cascade Support"}),
-        ("(?<=[0-9] )Spell Echo", {"link": "Spell Echo Support"}),
-        ("(?<=[0-9] )Spell Totem", {"link": "Spell Totem Support"}),
-        ("(?<=[0-9] )Spellblade", {"link": "Spellblade Support"}),
-        ("(?<=[0-9] )Stun", {"link": "Stun Support"}),
-        ("(?<=[0-9] )Summon Phantasm", {"link": "Summon Phantasm Support"}),
-        ("(?<=[0-9] )Swift Affliction", {"link": "Swift Affliction Support"}),
-        ("(?<=[0-9] )Swift Assembly", {"link": "Swift Assembly Support"}),
-        ("(?<=[0-9] )Swiftbrand", {"link": "Swiftbrand Support"}),
-        ("(?<=[0-9] )Transfusion", {"link": "Transfusion Support"}),
-        ("(?<=[0-9] )Trap and Mine Damage", {"link": "Trap and Mine Damage Support"}),
-        ("(?<=[0-9] )Trap", {"link": "Trap Support"}),
-        ("(?<=[0-9] )Trauma", {"link": "Trauma Support"}),
-        ("(?<=[0-9] )Trinity", {"link": "Trinity Support"}),
-        ("(?<=[0-9] )Unbound Ailments", {"link": "Unbound Ailments Support"}),
-        ("(?<=[0-9] )Unholy Trinity", {"link": "Unholy Trinity Support"}),
-        ("(?<=[0-9] )Unleash", {"link": "Unleash Support"}),
-        ("(?<=[0-9] )Urgent Orders", {"link": "Urgent Orders Support"}),
-        ("(?<=[0-9] )Vaal Sacrifice", {"link": "Vaal Sacrifice Support"}),
-        ("(?<=[0-9] )Vaal Temptation", {"link": "Vaal Temptation Support"}),
-        ("(?<=[0-9] )Vicious Projectiles", {"link": "Vicious Projectiles Support"}),
-        ("(?<=[0-9] )Vile Toxins", {"link": "Vile Toxins Support"}),
-        ("(?<=[0-9] )Void Manipulation", {"link": "Void Manipulation Support"}),
-        ("(?<=[0-9] )Void Shockwave", {"link": "Void Shockwave Support"}),
-        ("(?<=[0-9] )Voidstorm", {"link": "Voidstorm Support"}),
-        ("(?<=[0-9] )Volatility", {"link": "Volatility Support"}),
-        ("(?<=[0-9] )Volley", {"link": "Volley Support"}),
-        ("(?<=[0-9] )Windburst", {"link": "Windburst Support"}),
-        ("(?<=[0-9] )Withering Touch", {"link": "Withering Touch Support"}),
-        #
-        # Other supports
-        #
-        ("(?<=[0-9] )Divine Blessing", {"link": "Divine Blessing Support"}),
-        ("(?<=[0-9] )Earthbreaker", {"link": "Earthbreaker Support"}),
         #
         # Cluster jewel notables
         #
@@ -1559,6 +1313,7 @@ def _make_inter_wiki_re():
 
 _inter_wiki_re = _make_inter_wiki_re()
 
+
 # =============================================================================
 # Classes
 # =============================================================================
@@ -1583,14 +1338,12 @@ class BaseParser:
     _HIDDEN_FORMAT = {
         "English": "%s (Hidden)",
     }
-    _MISSING_MSG = "Several arguments have not been found:\n%s"
-
-    _TC_KWARGS = {}
 
     _files = []
     _translations = []
+    _TC_KWARGS = {}
 
-    def __init__(self, base_path, parsed_args):
+    def __init__(self, base_path, parsed_args=[]):
         self.parsed_args = parsed_args
         # Make sure to load the appropriate version of the specification
         self.specification = load(version=config.get_option("version"))
@@ -1628,12 +1381,11 @@ class BaseParser:
         )
 
         self.custom = get_custom_translation_file()
-        self.hardcoded = get_hardcoded_translation_file()
 
         self._img_path = None
         self.lang = config.get_option("language")
 
-    def _column_index_filter(self, dat_file_name, column_id, arg_list, error_msg=_MISSING_MSG):
+    def _column_index_filter(self, dat_file_name, column_id, arg_list, error_msg=None):
         self.rr[dat_file_name].build_index(column_id)
 
         rows = []
@@ -1651,7 +1403,8 @@ class BaseParser:
                 missing.append(argument)
 
         if missing:
-            console(self._MISSING_MSG % "\n".join(missing), msg=Msg.warning)
+            error_msg = error_msg or "Several arguments have not been found:\n%s"
+            console(error_msg % "\n".join(missing), msg=Msg.warning)
 
         return rows
 
@@ -1670,6 +1423,18 @@ class BaseParser:
 
     def _format_detailed(self, custom, ingame):
         return self._DETAILED_FORMAT % (custom, ingame)
+
+    def _format_skill_link(self, sid, name=None):
+        if name:
+            return "{{sl|id=%s|name=%s}}" % (sid, name)
+        else:
+            return "{{sl|id=%s}}" % sid
+
+    def _format_custom_hidden(self, string):
+        return "%s (%s)" % (string, _LANG[self.lang]["Hidden"])
+
+    def _format_custom_veiled(self, string, affix_type):
+        return "{{Veiled|%s|%s}}" % (affix_type, string)
 
     def _format_description_tags(self, text, tag_handler=None):
         tag_handler = tag_handler or TagHandler(self.rr)
@@ -1725,119 +1490,131 @@ class BaseParser:
                 (stat, self._fix_sign(value, mod["Id"], stat)) for stat, value in zip(stats, values)
             )
 
-        # Check for hardcoded stat descriptions first
-        hardcoded_result = self.hardcoded.get_translation(
+        result = self.tc[translation_file].get_translation(
             stats,
             values,
             full_result=True,
             lang=self.lang,
         )
-        out = [make_inter_wiki_links(line) for line in hardcoded_result.lines]
+        out = []
 
-        # Next check the game's translation files
-        if hardcoded_result.missing_ids:
-            result = self.tc[translation_file].get_translation(
-                hardcoded_result.missing_ids,
-                hardcoded_result.missing_values,
-                full_result=True,
-                lang=self.lang,
+        if mod and mod["GrantedEffectsPerLevelKeys"]:
+            all_found_ids = set()
+            for tr in result.found:
+                all_found_ids.update(tr.ids)
+
+            for stat_id in result.source_ids:
+                if (
+                    stat_id.find("local_display_") == 0
+                    and result.source_values[stat_id][0] == 0
+                    and result.source_values[stat_id][1] == 0
+                    and stat_id not in all_found_ids
+                ):
+                    if "Id" not in self.rr["ClientStrings.dat64"].index:
+                        self.rr["ClientStrings.dat64"].build_index("Id")
+                    gepl = mod["GrantedEffectsPerLevelKeys"][0]
+                    if gepl:
+                        lvl = gepl["Level"]
+                        ge = gepl["GrantedEffect"]
+                        if ge["IsSupport"]:
+                            name = ge["SupportName"]
+                            cs_id = "ModGrantsSupportEffectWithLevel"
+                        else:
+                            name = None
+                            # Skills that cannot be supported are shown without a level
+                            cs_id = (
+                                "ModGrantsEffect"
+                                if ge["CannotBeSupported"]
+                                else "ModGrantsEffectWithLevel"
+                            )
+                        cs = self.rr["ClientStrings.dat64"].index["Id"][cs_id]["Text"]
+                        out.append(cs.format(self._format_skill_link(ge["Id"], name), lvl))
+                    break
+
+        if mod and mod["Domain"] == constants.MOD_DOMAIN.MONSTER:
+            default = self.tc["stat_descriptions.csd"].get_translation(
+                result.source_ids, result.source_values, full_result=True, lang=self.lang
             )
+            temp_ids = []
+            temp_trans = []
 
-            if mod and mod["Domain"] == constants.MOD_DOMAIN.MONSTER:
-                default = self.tc["stat_descriptions.csd"].get_translation(
-                    result.source_ids, result.source_values, full_result=True, lang=self.lang
-                )
-                temp_ids = []
-                temp_trans = []
-
-                for i, tr in enumerate(default.found):
-                    for j, tr2 in enumerate(result.found):
-                        if tr.ids != tr2.ids:
-                            continue
-
-                        r1 = tr.get_language(self.lang).format_string(default.values[i])
-                        r2 = tr2.get_language(self.lang).format_string(result.values[j])
-                        if r1 and r2 and r1[0] != r2[0]:
-                            temp_trans.append(self._format_detailed(r1[0], r2[0]))
-                        elif r2 and r2[0]:
-                            temp_trans.append(self._format_hidden(r2[0]))
-                        temp_ids.append(tr.ids)
-
-                    is_missing = False
-                    for tid in tr.ids:
-                        if tid in result.missing_ids:
-                            is_missing = True
-                            break
-
-                    if not is_missing:
+            for i, tr in enumerate(default.found):
+                for j, tr2 in enumerate(result.found):
+                    if tr.ids != tr2.ids:
                         continue
 
                     r1 = tr.get_language(self.lang).format_string(default.values[i])
-                    if r1 and r1[0]:
-                        temp_trans.append(self._format_hidden(r1[0]))
-                        temp_ids.append(tr.ids)
+                    r2 = tr2.get_language(self.lang).format_string(result.values[j])
+                    if r1 and r2 and r1.string != r2.string:
+                        temp_trans.append(self._format_detailed(r1.string, r2.string))
+                    elif r2 and r2.string:
+                        temp_trans.append(self._format_hidden(r2.string))
+                    temp_ids.append(tr.ids)
 
-                    for tid in tr.ids:
-                        try:
-                            i = result.missing_ids.index(tid)
-                        except ValueError:
-                            continue
-                        del result.missing_ids[i]
-                        del result.missing_values[i]
+                is_missing = False
+                for tid in tr.ids:
+                    if tid in result.missing_ids:
+                        is_missing = True
+                        break
 
-                index = 0
-                for i, tr in enumerate(result.found):
+                if not is_missing:
+                    continue
+
+                r1 = tr.get_language(self.lang).format_string(default.values[i])
+                if r1 and r1.string:
+                    temp_trans.append(self._format_hidden(r1.string))
+                    temp_ids.append(tr.ids)
+
+                for tid in tr.ids:
                     try:
-                        index = temp_ids.index(tr.ids)
+                        i = result.missing_ids.index(tid)
                     except ValueError:
-                        temp_ids.insert(index, tr.ids)
-                        temp_trans.insert(
-                            index,
-                            make_inter_wiki_links(
-                                process_keywords(
-                                    tr.get_language(self.lang).format_string(result.values[i])[0]
-                                )
-                            ),
+                        continue
+                    del result.missing_ids[i]
+                    del result.missing_values[i]
+
+            index = 0
+            for i, tr in enumerate(result.found):
+                try:
+                    index = temp_ids.index(tr.ids)
+                except ValueError:
+                    temp_ids.insert(index, tr.ids)
+                    temp_trans.insert(
+                        index,
+                        make_inter_wiki_links(
+                            process_keywords(
+                                tr.get_language(self.lang).format_string(result.values[i]).string
+                            )
+                        ),
+                    )
+                else:
+                    pass
+
+            for line in temp_trans:
+                if line:
+                    out.append(line)
+        else:
+            for i, line in enumerate(result.lines):
+                if line:
+                    # Append "(Hidden)" to custom hidden stats
+                    if "custom_hidden" in result.extra_strings[i]:
+                        line = self._format_custom_hidden(line)
+
+                    # Format veiled stats
+                    if "custom_veiled" in result.extra_strings[i]:
+                        line = self._format_custom_veiled(
+                            line, result.extra_strings[i]["custom_veiled"]
                         )
-                    else:
-                        pass
 
-                for line in temp_trans:
-                    if line:
-                        out.append(line)
-            else:
-                result_lines = result.lines
-                for client_string in result.client_string_formats:
-                    format: str = self.rr["ClientStrings.dat64"].index["Id"][client_string]["Text"]
-                    # works for now, may need to revisit if different formats are added to _CLIENT_STRINGS_LOOKUP
-                    result_lines = (
-                        [format.format(line) for line in result_lines] if result_lines else [format]
-                    )
+                    out.append(make_inter_wiki_links(process_keywords(line)))
 
-                for line in result_lines:
-                    if line:
-                        out.append(make_inter_wiki_links(process_keywords(line)))
-
-            if result.missing_ids:
-                # Then check for a custom result, using missing values from the results
-                custom_result = self.custom.get_translation(
-                    result.missing_ids,
-                    result.missing_values,
-                    full_result=True,
-                    lang=self.lang,
-                )
-
-                if custom_result.missing_ids:
-                    warnings.warn(
-                        f'Mod {mod["Id"] if mod is not None else "??"}: Missing translations for ids'
-                        f" {custom_result.missing_ids} and values {custom_result.missing_values}",
-                        MissingIdentifierWarning,
-                    )
-
-                # Save custom stat lines with "(hidden)" appended
-                for line in custom_result.lines:
-                    if line:
-                        out.append(self._HIDDEN_FORMAT[self.lang] % line)
+        # Warn about missing translations
+        if result.missing_ids:
+            warnings.warn(
+                f'Mod {mod["Id"] if mod is not None else "??"}: Missing translations for ids'
+                f" {result.missing_ids} and values {result.missing_values}",
+                MissingIdentifierWarning,
+            )
 
         finalout = []
         for line in out:
