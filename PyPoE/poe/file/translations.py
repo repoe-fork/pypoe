@@ -2915,6 +2915,14 @@ TQNumberFormat(
     dp=1,
 )
 
+# seconds per rotation
+TQNumberFormat(
+    id="degrees_per_second_to_degrees_2dp_if_required",
+    multiplier=360,
+    exponent=-1,
+    dp=2,
+)
+
 TranslationQuantifier(
     id="canonical_line",
     type=TranslationQuantifier.QuantifierTypes.STRING,
