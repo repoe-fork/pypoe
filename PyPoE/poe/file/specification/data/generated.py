@@ -5479,8 +5479,8 @@ specification = Specification(
                     enum="BETRAYAL_UPGRADE_SLOTS",
                 ),
                 Field(
-                    name="Data0",  # generated (unstable)
-                    type="ref|list|int",
+                    name="Keys0",  # generated (unstable)
+                    type="ref|list|ref|out",
                 ),
                 Field(
                     name="ItemVisualIdentityKey0",
@@ -26190,7 +26190,7 @@ specification = Specification(
                     type="int",
                 ),
                 Field(
-                    name="Flag1",
+                    name="Flag1",  # generated (unstable)
                     type="bool",
                 ),
             ),

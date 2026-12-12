@@ -2960,6 +2960,19 @@ for _handler_id in (
 ):
     TranslationQuantifier(id=_handler_id)
 
+# PoE2 1.0.0.1: new single-argument handlers. Not resolved to text here; the number passes
+# through unchanged.
+for _handler_id in (
+    "soul_entrapment_soul_name",
+    "conquerors_reforge_currency_hash_index",
+    "headhunter_indexable_monster_mod_name",
+    "lesser_affinity",
+    "medium_affinity",
+    "greater_affinity",
+):
+    TranslationQuantifier(id=_handler_id)
+
+
 #
 # Can be used in custom descriptions files
 #
