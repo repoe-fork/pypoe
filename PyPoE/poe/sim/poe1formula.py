@@ -46,6 +46,7 @@ Documentation
 # =============================================================================
 
 # Python
+import math
 from enum import Enum
 
 # self
@@ -147,26 +148,16 @@ def gem_stat_requirement(level, gtype=GemTypes.support, multi=100):
     Calculates and returns the stat requirement for the specified level
     requirement.
 
-    The calculations vary depending on the gem type (i.e. active or support gem)
-    and on the multiplier.
+    A single formula covers both gem types and every multiplier::
 
-    Currently only specific multipliers (100, 60, 40, etc.) are supported.
+        (20 + (level - 3) * 3) * (multi / 100) ** 0.9 * stat_type
 
+    where ``stat_type`` is 0.7 for active gems and 0.5 for support gems. The
+    result is rounded half up, and results below 14 are returned as 0.
 
     .. warning::
-        These functions are primarily reverse engineered and may break with
-        updates.
-
-        Generally, the gem stat requirements seem to be based on a linear
-        function (i.e. f(x) = ax+b), however values are rounded.
-
-        For the values a & b were calculated with linear regression, then
-        sightly adjusted to produce the correct results for existing gems, but
-        it may not be entirely accurate.
-        In particular it seems strange that the formula changes depending on the
-        multiplier; I haven't been able to figure out a single formula that
-        works for all, so for the time being each multiplier comes with their
-        own formula.
+        This formula is fitted to the requirements shown in game, not read from
+        the game files, and may break with updates.
 
     Parameters
     ----------
@@ -187,41 +178,24 @@ def gem_stat_requirement(level, gtype=GemTypes.support, multi=100):
     Raises
     ------
     ValueError
-        if multi is unsupported
+        if multi is below 0
         if gtype is invalid
     """
     if gtype == GemTypes.active:
-        b = 8 * multi / 100
-        if multi == 100:
-            a = 2.1
-            # can't find a good a for 8
-            b = 7.75
-        elif multi == 75:
-            a = 1.62
-        elif multi == 60:
-            a = 1.325
-        elif multi == 40:
-            a = 0.924
-        else:
-            raise ValueError("Unsupported multi '%s'" % multi)
+        stat_type = 0.7
     elif gtype == GemTypes.support:
-        b = 6 * multi / 100
-        if multi == 250:
-            a = 3.39
-        elif multi == 100:
-            a = 1.495
-        elif multi == 60:
-            a = 0.945  # 1.575*0.6
-        elif multi == 40:
-            a = 0.6575  # 1.64375 * 0.6
-        else:
-            raise ValueError("Unsupported multi '%s'" % multi)
+        stat_type = 0.5
     else:
         raise ValueError("Invalid gtype '%s'. Valid types are:\n%s" % (gtype, GemTypes))
 
+    if multi < 0:
+        raise ValueError("Unsupported multi '%s'" % multi)
+
     if level is None:
         return 0
-    result = round(level * a + b)
+    value = (20 + (level - 3) * 3) * (multi / 100) ** 0.9 * stat_type
+    # math.floor(x + 0.5) rounds half up; round() rounds half to even.
+    result = math.floor(value + 0.5)
     # Attribute requirements lower then 14 are not displayed in game.
     # TODO: Would it be more appropriate to output the result as-is and
     #       handle display on the wiki side?
