@@ -209,7 +209,6 @@ def _adapt_to_spec(
     schema: list,
     virtual_fields: dict[str, dict[str, VirtualField]],
 ):
-    spec = specification.load(version=version)
     # Naively map names for now, could validate that column types are compatible
     source = {table.name: [col.name for col in table.columns if col.name] for table in schema}
 
@@ -217,19 +216,23 @@ def _adapt_to_spec(
         for field in fields:
             virtual_fields[table][field.name] = field
 
-    for table, file in spec.items():
-        table = table.removesuffix(".dat")
-        if table not in source:
-            continue
-        for name, field in file.fields.items():
-            if name not in virtual_fields[table] and name not in source[table]:
-                for mapped in common_aliases(name):
-                    if mapped not in virtual_fields[table] and mapped in source[table]:
-                        virtual_fields[table][name] = VirtualField(name, (mapped,), alias=True)
+    try:
+        spec = specification.load(version=version)
+        for table, file in spec.items():
+            table = table.removesuffix(".dat")
+            if table not in source:
+                continue
+            for name, field in file.fields.items():
+                if name not in virtual_fields[table] and name not in source[table]:
+                    for mapped in common_aliases(name):
+                        if mapped not in virtual_fields[table] and mapped in source[table]:
+                            virtual_fields[table][name] = VirtualField(name, (mapped,), alias=True)
 
-        for name, field in file.virtual_fields.items():
-            if name not in virtual_fields[table] and name not in source[table]:
-                virtual_fields[table][name] = field
+            for name, field in file.virtual_fields.items():
+                if name not in virtual_fields[table] and name not in source[table]:
+                    virtual_fields[table][name] = field
+    except ModuleNotFoundError:
+        pass
 
 
 def _convert_virtual_fields(fields: list[VirtualField]) -> str:
