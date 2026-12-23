@@ -147,8 +147,13 @@ def _convert_column(table_name: str, column, name_generator: UnknownColumnNameGe
     if column.name:
         spec += f'                    name="{column_name}",\n'
     else:
-        # specify column at https://github.com/poe-tool-dev/dat-schema and re-import
-        spec += f'                    name="{column_name}", # generated (unstable)\n'
+        # Using a generated column name causes hard-to-detect bugs, if columns are added before
+        # or after this one
+        spec += (
+            f"                    # unknown column, please submit a pr to poe-tool-dev/dat-schema\n"
+            f"                    # (see also pob's src/Export/spec.lua) then regenerate this file\n"
+            f'                    name="{column_name}",\n'
+        )
     spec += f'                    type="{column_type}",\n'
     if column.references and not column.type == "enumrow":
         spec += f'                    key="{column.references.table}.dat",\n'
