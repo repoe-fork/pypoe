@@ -100,6 +100,17 @@ __all__ = [
 
 DAT_FILE_MAGIC_NUMBER = b"\xbb\xbb\xbb\xbb\xbb\xbb\xbb\xbb"
 
+
+def _resolve_common_alias(column_name, columns):
+    aliases = set(common_aliases(column_name))
+    matching_columns = [
+        name for name in columns if name in aliases or column_name in common_aliases(name)
+    ]
+    if len(matching_columns) == 1:
+        return matching_columns[0]
+    return None
+
+
 # =============================================================================
 # Classes
 # =============================================================================
@@ -406,15 +417,9 @@ class DatRecord(list):
                         value = next(filter(lambda v: v is not None, value), None)
                     return value
 
-                aliases = set(common_aliases(item))
-                matching_columns = [
-                    name
-                    for name in self.parent.table_columns
-                    if name in aliases or item in common_aliases(name)
-                ]
-                if len(matching_columns) != 1:
+                column_name = _resolve_common_alias(item, self.parent.table_columns)
+                if column_name is None:
                     raise KeyError(f"No column {item} found in {self.parent.file_name}")
-                column_name = matching_columns[0]
 
             value = list.__getitem__(self, self.parent.table_columns[column_name]["index"])
             if isinstance(value, DatValue):
@@ -739,38 +744,75 @@ class DatReader(ReprMixin):
             if not specified, the index will be build for any 'unique' columns
             by default
         """
-        aliases = {
+        virtual_aliases = {
             virtual.name: virtual.fields[0]
             for virtual in self.specification.virtual_fields.values()
             if virtual.alias and len(virtual.fields) == 1
         }
-        inv_alias = defaultdict(list)
-        for alias, field in aliases.items():
-            inv_alias[field].append(alias)
-
-        columns = set()
+        requested_columns = OrderedDict()
         if column is None:
-            for column in self.columns_unique:
-                columns.add(column)
+            requested_names = self.columns_unique
         elif isinstance(column, str):
-            columns.add(aliases.get(column, column))
+            requested_names = (column,)
         elif isinstance(column, Iterable):
-            for c in column:
-                columns.add(aliases.get(c, c))
+            requested_names = column
+        else:
+            requested_names = ()
 
-        for column in columns:
-            self.index[column] = IndexResults(self, column)
-            for alias in inv_alias[column]:
-                self.index[alias] = self.index[column]
+        for requested_name in requested_names:
+            if requested_name in self.table_columns:
+                index_column = requested_name
+            elif requested_name in self.specification.virtual_fields:
+                if requested_name not in virtual_aliases:
+                    raise KeyError(f"No column {requested_name} found in {self.file_name}")
+                target = virtual_aliases[requested_name]
+                index_column = (
+                    target
+                    if target in self.table_columns
+                    else _resolve_common_alias(target, self.table_columns)
+                )
+            else:
+                index_column = _resolve_common_alias(requested_name, self.table_columns)
+
+            if index_column is None:
+                raise KeyError(f"No column {requested_name} found in {self.file_name}")
+            requested_columns.setdefault(index_column, set()).add(requested_name)
+
+        virtual_aliases_by_column = defaultdict(list)
+        for alias, target in virtual_aliases.items():
+            index_column = (
+                target
+                if target in self.table_columns
+                else _resolve_common_alias(target, self.table_columns)
+            )
+            if index_column is not None:
+                virtual_aliases_by_column[index_column].append(alias)
+
+        for index_column, names in requested_columns.items():
+            index = IndexResults(self, index_column)
+            self.index[index_column] = index
+
+            for name, old_index in tuple(self.index.items()):
+                if (
+                    name not in self.table_columns
+                    and isinstance(old_index, IndexResults)
+                    and old_index.column == index_column
+                ):
+                    self.index[name] = index
+
+            for alias in virtual_aliases_by_column[index_column]:
+                self.index[alias] = index
+            for name in names:
+                self.index[name] = index
 
         for row in self:
-            for column in columns:
-                if self.specification.fields[column].type.startswith("ref|list"):
-                    for key in row[column]:
-                        self.index[column][key].append(row)
+            for index_column in requested_columns:
+                if self.specification.fields[index_column].type.startswith("ref|list"):
+                    for key in row[index_column]:
+                        self.index[index_column][key].append(row)
                 else:
-                    key = row[column]
-                    self.index[column][key].append(row)
+                    key = row[index_column]
+                    self.index[index_column][key].append(row)
 
     def row_iter(self):
         """
