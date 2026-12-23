@@ -39,6 +39,7 @@ TODO
 # Python
 import os
 import struct
+from types import SimpleNamespace
 
 # 3rd Party
 import pytest
@@ -171,6 +172,94 @@ def test_load():
 # DatValue instances are created by the script, so they don't contain any
 # error checking upon creation themselves.
 # Hence we just test for them working correctly with correct information.
+
+
+class TestDatRecord:
+    @staticmethod
+    def make_record(columns, values, virtual_fields=None):
+        parent = SimpleNamespace(
+            table_columns={name: {"index": index} for index, name in enumerate(columns)},
+            specification={"virtual_fields": virtual_fields or {}},
+            file_name="PassiveSkills.dat64",
+        )
+        record = dat.DatRecord(parent, 0)
+        record.extend(values)
+        return record
+
+    @pytest.mark.parametrize(
+        "column, requested_name",
+        (
+            ("PassiveSkillBuffs", "PassiveSkillBuffsKeys"),
+            ("PassiveSkillBuffsKeys", "PassiveSkillBuffs"),
+            ("BuffTemplates2", "BuffTemplatesKeys2"),
+            ("BuffTemplatesKeys2", "BuffTemplates2"),
+        ),
+    )
+    def test_common_alias_fallback(self, column, requested_name):
+        record = self.make_record((column,), (42,))
+
+        assert record[requested_name] == 42
+
+    def test_exact_column_precedes_alias_fallback(self):
+        record = self.make_record(
+            ("PassiveSkillBuffs", "PassiveSkillBuffsKeys"),
+            (42, 43),
+        )
+
+        assert record["PassiveSkillBuffsKeys"] == 43
+
+    def test_exact_virtual_field_precedes_alias_fallback(self):
+        record = self.make_record(
+            ("PassiveSkillBuffs", "VirtualValue"),
+            (42, 43),
+            virtual_fields={
+                "PassiveSkillBuffsKeys": {
+                    "fields": ("VirtualValue",),
+                    "zip": False,
+                    "alias": False,
+                }
+            },
+        )
+
+        assert record["PassiveSkillBuffsKeys"] == [43]
+
+    def test_common_alias_fallback_dereferences_dat_value(self):
+        record = self.make_record(
+            ("PassiveSkillBuffs",),
+            (dat.DatValue(value=42),),
+        )
+
+        assert record["PassiveSkillBuffsKeys"] == 42
+
+    def test_ambiguous_common_alias_raises_key_error(self):
+        record = self.make_record(("SkillKey", "SkillKeys"), (42, 43))
+
+        with pytest.raises(KeyError, match="No column Skill found in PassiveSkills.dat64"):
+            record["Skill"]
+
+    def test_virtual_fields_are_not_alias_fallback_targets(self):
+        record = self.make_record(
+            ("VirtualValue",),
+            (42,),
+            virtual_fields={
+                "PassiveSkillBuffsKeys": {
+                    "fields": ("VirtualValue",),
+                    "zip": False,
+                    "alias": False,
+                }
+            },
+        )
+
+        with pytest.raises(
+            KeyError, match="No column PassiveSkillBuffs found in PassiveSkills.dat64"
+        ):
+            record["PassiveSkillBuffs"]
+
+    def test_unknown_column_raises_key_error(self):
+        record = self.make_record(("PassiveSkillBuffs",), (42,))
+
+        with pytest.raises(KeyError, match="No column Unknown found in PassiveSkills.dat64"):
+            record["Unknown"]
 
 
 class TestDatValue:

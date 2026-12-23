@@ -77,6 +77,7 @@ from PyPoE.poe.file.shared.cache import AbstractFileCache
 from PyPoE.poe.file.specification.data import stable
 from PyPoE.poe.file.specification.errors import SpecificationError, SpecificationWarning
 from PyPoE.poe.file.specification.fields import Specification
+from PyPoE.poe.file.specification.generation.column_naming import common_aliases
 
 # self
 from PyPoE.shared.decorators import deprecated, doc
@@ -394,21 +395,31 @@ class DatRecord(list):
 
     def __getitem__(self, item):
         if isinstance(item, str):
-            if item in self.parent.table_columns:
-                value = list.__getitem__(self, self.parent.table_columns[item]["index"])
-                if isinstance(value, DatValue):
-                    value = value.get_value()
-                return value
-            elif item in self.parent.specification["virtual_fields"]:
-                field = self.parent.specification["virtual_fields"][item]
-                value = [self[fn] for fn in field["fields"]]
-                if field["zip"]:
-                    value = zip(*value)
-                if field["alias"]:
-                    value = next(filter(lambda v: v is not None, value), None)
-                return value
-            else:
-                raise KeyError(f"No column {item} found in {self.parent.file_name}")
+            column_name = item
+            if column_name not in self.parent.table_columns:
+                if item in self.parent.specification["virtual_fields"]:
+                    field = self.parent.specification["virtual_fields"][item]
+                    value = [self[fn] for fn in field["fields"]]
+                    if field["zip"]:
+                        value = zip(*value)
+                    if field["alias"]:
+                        value = next(filter(lambda v: v is not None, value), None)
+                    return value
+
+                aliases = set(common_aliases(item))
+                matching_columns = [
+                    name
+                    for name in self.parent.table_columns
+                    if name in aliases or item in common_aliases(name)
+                ]
+                if len(matching_columns) != 1:
+                    raise KeyError(f"No column {item} found in {self.parent.file_name}")
+                column_name = matching_columns[0]
+
+            value = list.__getitem__(self, self.parent.table_columns[column_name]["index"])
+            if isinstance(value, DatValue):
+                value = value.get_value()
+            return value
 
         if item == 0:
             # rr.index has a different shape depending on if a column is marked as unique in the schema.
