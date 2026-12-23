@@ -276,7 +276,7 @@ class BundleRecord(IndexRecord):
         """
         return "Bundles2/" + self.file_name
 
-    def read(self, file_path_or_raw: Union[str, bytes]):
+    def read(self, file_path_or_raw: Union[str, bytes], download_cache_dir: str = None):
         """
         Reads the contents of this bundle if they haven't been read already
 
@@ -287,7 +287,7 @@ class BundleRecord(IndexRecord):
         """
         if self.contents is None:
             self.contents = Bundle()
-            self.contents.read(file_path_or_raw)
+            self.contents.read(file_path_or_raw, download_cache_dir=download_cache_dir)
             self.contents.decompress()
 
 

@@ -69,8 +69,11 @@ Exceptions & Warnings
 # =============================================================================
 
 # Python
+import hashlib
 import os
 import re
+import shutil
+import tempfile
 from enum import IntEnum
 from io import BytesIO
 from time import sleep
@@ -140,7 +143,12 @@ class AbstractFileReadOnly(ReprMixin):
         raise NotImplementedError()
 
     def get_read_buffer(
-        self, file_path_or_raw: Union[BytesIO, bytes, str], function: Callable, *args, **kwargs
+        self,
+        file_path_or_raw: Union[BytesIO, bytes, str],
+        function: Callable,
+        *args,
+        download_cache_dir: str = None,
+        **kwargs,
     ) -> Any:
         """
         Will attempt to open the given file_path_or_raw in read mode and pass
@@ -153,6 +161,8 @@ class AbstractFileReadOnly(ReprMixin):
             file path, bytes or buffer to read from
         function
             function that will be called with the buffer keyword argument
+        download_cache_dir
+            optional directory for caching complete HTTPS responses by URL
         args
             Additional positional arguments to pass to the specified function
         kwargs
@@ -177,10 +187,50 @@ class AbstractFileReadOnly(ReprMixin):
             if file_path_or_raw.startswith("https://"):
                 parsed = parse.urlparse(file_path_or_raw)
                 url = "https://" + parsed.netloc + parse.quote(parsed.path)
+                cache_path = None
+                if download_cache_dir:
+                    os.makedirs(download_cache_dir, exist_ok=True)
+                    url_hash = hashlib.sha256(file_path_or_raw.encode("utf-8")).hexdigest()
+                    cache_path = os.path.join(download_cache_dir, url_hash)
+
                 err = None
                 for i in range(4):
                     try:
-                        return function(*args, buffer=request.urlopen(url), **kwargs)
+                        if cache_path and os.path.isfile(cache_path):
+                            with open(cache_path, "rb") as buffer:
+                                return function(*args, buffer=buffer, **kwargs)
+
+                        if cache_path:
+                            temporary_path = None
+                            try:
+                                with request.urlopen(url) as response:
+                                    if response.getcode() != 200:
+                                        raise OSError(f"HTTP response code: {response.getcode()}")
+                                    with tempfile.NamedTemporaryFile(
+                                        mode="wb", dir=download_cache_dir, delete=False
+                                    ) as temporary_file:
+                                        temporary_path = temporary_file.name
+                                        shutil.copyfileobj(response, temporary_file)
+                                        expected_size = response.headers.get("Content-Length")
+                                        if (
+                                            expected_size is not None
+                                            and temporary_file.tell() != int(expected_size)
+                                        ):
+                                            raise OSError(
+                                                f"Incomplete HTTP response: expected {expected_size} bytes, "
+                                                f"received {temporary_file.tell()}"
+                                            )
+                                os.replace(temporary_path, cache_path)
+                                temporary_path = None
+                            finally:
+                                if temporary_path and os.path.exists(temporary_path):
+                                    os.unlink(temporary_path)
+
+                            with open(cache_path, "rb") as buffer:
+                                return function(*args, buffer=buffer, **kwargs)
+
+                        with request.urlopen(url) as buffer:
+                            return function(*args, buffer=buffer, **kwargs)
                     except Exception as e:
                         if err:
                             console(f"Error {i} was: {err}", msg=Msg.error)

@@ -107,16 +107,19 @@ class FileSystem:
     when the get_file method is called.
     """
 
-    def __init__(self, root_path: str):
+    def __init__(self, root_path: str, download_cache_dir: str = None):
         """
         Parameters
         ----------
         root_path
             The root game directory path (where PathOfExile.exe is located)
+        download_cache_dir
+            Optional directory for caching complete HTTPS index and bundle downloads
         """
         self.directory: Union[FileSystemNode, None] = None
 
         self.root_path: str = root_path
+        self.download_cache_dir = download_cache_dir
         self.ggpk: Union[GGPKFile, None] = None
 
         ggpk_path = os.path.join(root_path, "Content.ggpk")
@@ -128,9 +131,15 @@ class FileSystem:
         self.index: Union[Index, None] = Index()
         try:
             if self.ggpk:
-                self.index.read(self.ggpk[self.index.PATH].record.extract())
+                self.index.read(
+                    self.ggpk[self.index.PATH].record.extract(),
+                    download_cache_dir=self.download_cache_dir,
+                )
             else:
-                self.index.read(os.path.join(root_path, self.index.PATH))
+                self.index.read(
+                    os.path.join(root_path, self.index.PATH),
+                    download_cache_dir=self.download_cache_dir,
+                )
         except FileNotFoundError:
             self.index = None
 
@@ -155,9 +164,15 @@ class FileSystem:
                 pass
             else:
                 if self.ggpk:
-                    fr.bundle.read(self.ggpk[fr.bundle.ggpk_path].record.extract())
+                    fr.bundle.read(
+                        self.ggpk[fr.bundle.ggpk_path].record.extract(),
+                        download_cache_dir=self.download_cache_dir,
+                    )
                 else:
-                    fr.bundle.read(os.path.join(self.root_path, fr.bundle.ggpk_path))
+                    fr.bundle.read(
+                        os.path.join(self.root_path, fr.bundle.ggpk_path),
+                        download_cache_dir=self.download_cache_dir,
+                    )
                 return fr.get_file()
 
         # If the file is in the index, this section can't be reached
