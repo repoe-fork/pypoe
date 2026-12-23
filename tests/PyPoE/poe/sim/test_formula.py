@@ -170,6 +170,17 @@ for gem in gems:
         for row in g["result"]:
             cmp_tests.append((row[1], g["gtype"], multi, row[2 + i]))
 
+# Single values shown in game where rounding decides the result
+cmp_tests += [
+    # Temporal Chains level 8, Dex
+    (45, poe1formula.GemTypes.active, 60, 65),
+    # Spectral Throw level 11, Dex and Str
+    (36, poe1formula.GemTypes.active, 60, 53),
+    (36, poe1formula.GemTypes.active, 40, 37),
+    # Multistrike Support level 1, Str
+    (38, poe1formula.GemTypes.support, 60, 39),
+]
+
 # =============================================================================
 # Tests
 # =============================================================================
