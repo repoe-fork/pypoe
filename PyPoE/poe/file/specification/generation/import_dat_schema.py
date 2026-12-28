@@ -177,12 +177,16 @@ def _convert_table(table, virtual_fields: dict[str, VirtualField]) -> str:
 
 
 def _convert_columns(table_name: str, columns: list) -> str:
-    spec = "            fields=(\n"
     column_name_generator = UnknownColumnNameGenerator()
+    lines = []
+    known = 0
     for column in columns:
-        spec += _convert_column(table_name, column, column_name_generator)
-    spec += "            ),\n"
-    return spec
+        count = column_name_generator._count
+        lines.append(_convert_column(table_name, column, column_name_generator))
+        if count == column_name_generator._count:
+            known = len(lines)
+
+    return f"            fields=(\n{''.join(lines[:known])}            ),\n"
 
 
 def _convert_column(table_name: str, column, name_generator: UnknownColumnNameGenerator) -> str:
