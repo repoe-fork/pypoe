@@ -35,6 +35,8 @@ from PyPoE.poe import constants
 
 __all__ = ["load"]
 
+from PyPoE.poe.file.specification.generation.import_dat_schema import get_spec
+
 # =============================================================================
 # Globals
 # =============================================================================
@@ -88,15 +90,18 @@ def load(path=None, version=constants.VERSION.DEFAULT, reload=False, validate=No
             validate = False
 
         if version in (
-            constants.VERSION.STABLE,
-            constants.VERSION.BETA,
-            constants.VERSION.ALPHA,
-            constants.VERSION.GENERATED,
+            constants.VERSION.POE1,
             constants.VERSION.POE2,
         ):
-            module = importlib.import_module(
-                "PyPoE.poe.file.specification.data.%s" % version.name.lower()
-            )
+            try:
+                module = importlib.import_module(
+                    "PyPoE.poe.file.specification.data.%s" % version.name.lower()
+                )
+                spec = module.specification
+            except ModuleNotFoundError:
+                spec = get_spec(version)
+                if validate is None:
+                    validate = True
         else:
             raise ValueError("Unknown version or version currently not supported: %s" % version)
     else:
@@ -104,11 +109,13 @@ def load(path=None, version=constants.VERSION.DEFAULT, reload=False, validate=No
             validate = True
 
         module = SourceFileLoader("", path).load_module()
+        spec = module.specification
 
     if reload:
-        importlib.reload(module)
+        module = importlib.reload(module)
+        spec = module.specification
 
     if validate:
-        module.specification.validate()
+        spec.validate()
 
-    return module.specification
+    return spec

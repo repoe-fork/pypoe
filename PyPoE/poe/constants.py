@@ -108,16 +108,15 @@ class VERSION(IntEnumOverride):
 
     """
 
-    STABLE = 1
-    BETA = 2
-    ALPHA = 4
-    GENERATED = 8
-    POE2 = 16
-    POE2_STABLE = 32
+    STABLE = 4  # legacy poe1 schema, unmaintained but used to adapt schema for back-compatibility
 
-    ALL = STABLE | BETA | ALPHA | GENERATED
+    POE1 = 1
+    POE2 = 2
 
-    DEFAULT = STABLE
+    ALL = POE1 | POE2
+
+    DEFAULT = POE1
+    GENERATED = POE1  # legacy alias (still used as of 2026)
 
 
 class DISTRIBUTOR(IntEnumOverride):

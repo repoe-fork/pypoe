@@ -3,6 +3,7 @@ Generates :py:mod:`PyPoE.poe.file.specification.data.generated` from
 https://github.com/poe-tool-dev/dat-schema.
 """
 
+import ast
 import json
 import os
 import urllib.request
@@ -11,8 +12,8 @@ from collections import defaultdict
 from types import SimpleNamespace
 
 from PyPoE.poe import constants
-from PyPoE.poe.file import specification
-from PyPoE.poe.file.specification.fields import VirtualField
+from PyPoE.poe.file.specification.data.stable import specification as stable
+from PyPoE.poe.file.specification.fields import Field, File, Specification, VirtualField
 from PyPoE.poe.file.specification.generation.column_naming import (
     UnknownColumnNameGenerator,
     common_aliases,
@@ -69,6 +70,64 @@ def main():
 
     output_spec = _convert_tables(input_spec, virtual_fields, sequel)
     _write_spec(output_spec, args.output or (DESTINATION2 if args.poe2 else DESTINATION))
+
+
+def get_spec(version: constants.VERSION) -> Specification:
+    schema_json = _read_latest_dat_schema_release(SCHEMA_URL)
+    input_spec = _load_dat_schema_tables(schema_json, version.value)
+    virtual_fields = defaultdict(dict)
+    if version == constants.VERSION.POE1:
+        _adapt_to_spec(constants.VERSION.STABLE, input_spec, virtual_fields)
+    else:
+        _adapt_to_spec(version, input_spec, virtual_fields)
+    return _load_specification(_convert_tables(input_spec, virtual_fields, version.value))
+
+
+def _load_specification(module_source: str) -> Specification:
+    module = ast.parse(module_source)
+    for statement in module.body:
+        if isinstance(statement, ast.Assign) and any(
+            isinstance(target, ast.Name) and target.id == "specification"
+            for target in statement.targets
+        ):
+            specification = _evaluate_specification_expression(statement.value)
+            if isinstance(specification, Specification):
+                return specification
+            raise ValueError("Generated module did not define a Specification object")
+    raise ValueError("Generated module did not define a specification assignment")
+
+
+def _evaluate_specification_expression(node: ast.AST):
+    if isinstance(node, ast.Constant):
+        return node.value
+    if isinstance(node, ast.Tuple):
+        return tuple(_evaluate_specification_expression(item) for item in node.elts)
+    if isinstance(node, ast.List):
+        return [_evaluate_specification_expression(item) for item in node.elts]
+    if isinstance(node, ast.Dict):
+        if any(key is None for key in node.keys):
+            raise ValueError("Dictionary unpacking is not allowed in generated specifications")
+        return {
+            _evaluate_specification_expression(key): _evaluate_specification_expression(value)
+            for key, value in zip(node.keys, node.values)
+        }
+    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+        constructors = {
+            "Field": Field,
+            "File": File,
+            "Specification": Specification,
+            "VirtualField": VirtualField,
+        }
+        constructor = constructors.get(node.func.id)
+        if constructor is None or any(keyword.arg is None for keyword in node.keywords):
+            raise ValueError("Only specification constructors are allowed in generated modules")
+        args = [_evaluate_specification_expression(arg) for arg in node.args]
+        kwargs = {
+            keyword.arg: _evaluate_specification_expression(keyword.value)
+            for keyword in node.keywords
+        }
+        return constructor(*args, **kwargs)
+    raise ValueError(f"Unsupported expression in generated specification: {type(node).__name__}")
 
 
 def _read_latest_dat_schema_release(url) -> str:
@@ -216,9 +275,8 @@ def _adapt_to_spec(
         for field in fields:
             virtual_fields[table][field.name] = field
 
-    try:
-        spec = specification.load(version=version)
-        for table, file in spec.items():
+    if version == constants.VERSION.STABLE:
+        for table, file in stable.items():
             table = table.removesuffix(".dat")
             if table not in source:
                 continue
@@ -231,8 +289,6 @@ def _adapt_to_spec(
             for name, field in file.virtual_fields.items():
                 if name not in virtual_fields[table] and name not in source[table]:
                     virtual_fields[table][name] = field
-    except ModuleNotFoundError:
-        pass
 
 
 def _convert_virtual_fields(fields: list[VirtualField]) -> str:
